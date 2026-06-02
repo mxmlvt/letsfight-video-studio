@@ -22,15 +22,15 @@
       "punchFrame": 95,
       "chapterLabel": "Co na trening?",
       "narration": "Co założyć na pierwszy trening kickboxingu? Nie musisz wydawać setek na drogie marki. Wystarczy że strój spełnia dwa proste warunki — zaraz ci je pokażę.",
-      "durationInFrames": 289,
+      "durationInFrames": 280,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-0.mp3"
     },
     {
       "type": "intro",
       "hook": "Źle dobrany strój potrafi zepsuć trening tak samo skutecznie jak słabo dobrane buty zepsują bieg.",
       "chapterLabel": "Czemu strój jest ważny",
-      "narration": "Źle dobrany strój potrafi zepsuć trening tak samo skutecznie jak słabe buty zepsują bieg. Krępuje ruchy. Trzyma pot. Powoduje otarcia. A jednocześnie nie potrzebujesz na to topowych marek za kosmiczne pieniądze.",
-      "durationInFrames": 433,
+      "narration": "Źle dobrany strój potrafi zepsuć trening tak samo skutecznie jak słabe buty zepsują bieg. Krępuje ruchy, trzyma pot, powoduje otarcia. Dobra wiadomość — żeby tego uniknąć, nie potrzebujesz topowych marek za kosmiczne pieniądze. Wystarczą dwie konkretne cechy stroju.",
+      "durationInFrames": 501,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-1.mp3"
     },
     {
@@ -39,7 +39,7 @@
       "subtext": "Swoboda ruchu i termoregulacja",
       "chapterLabel": "Temat odcinka",
       "narration": "Cały temat sprowadza się do dwóch rzeczy. Jak strój radzi sobie z twoim ruchem i jak radzi sobie z twoim potem.",
-      "durationInFrames": 232,
+      "durationInFrames": 216,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-2.mp3"
     },
     {
@@ -52,7 +52,7 @@
       ],
       "chapterLabel": "Swoboda",
       "narration": "Kickboxing to wysokie kopnięcia, dynamiczne ciosy, praca nóg. Twój strój musi za tym nadążać. Szukaj na metce słów spandex albo elastan — to one dają rozciągliwość. Z drugiej strony, za luźne ubrania też przeszkadzają. Workowate spodenki zaczepią się przy pierwszym wyższym kopnięciu.",
-      "durationInFrames": 542,
+      "durationInFrames": 537,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-3.mp3"
     },
     {
@@ -65,7 +65,7 @@
       ],
       "chapterLabel": "Termoregulacja",
       "narration": "Druga rzecz: pot. Po dwudziestu minutach intensywnego treningu pocisz się tak, że stara bawełniana koszulka waży dwa kilo. Poliester i mieszanki techniczne odprowadzają wilgoć od ciała. Czysta bawełna ją trzyma. Nie potrzebujesz najdroższej technologii, ale unikaj bawełny sto procent — to najgorszy wybór.",
-      "durationInFrames": 554,
+      "durationInFrames": 611,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-4.mp3"
     },
     {
@@ -76,7 +76,7 @@
       "variant": "dark",
       "chapterLabel": "Czy drogo",
       "narration": "Częste pytanie — czy musi być drogo? Krótka odpowiedź: nie. Dłuższa: zdecydowanie nie.",
-      "durationInFrames": 218,
+      "durationInFrames": 238,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-5.mp3"
     },
     {
@@ -85,11 +85,11 @@
       "bullets": [
         "Wygodne spodenki sportowe które już masz",
         "Sportowa koszulka oddychająca",
-        "Buty na zmianę i butelka wody"
+        "Klapki na nogi po treningu i butelka wody"
       ],
       "chapterLabel": "Pierwszy trening",
-      "narration": "Na pierwszy trening serio niczego nie musisz kupować. Wystarczą stare spodenki gimnastyczne, znoszona sportowa koszulka, buty na zmianę dla higieny. I tyle. Idź potrenować, zobacz czy ci się podoba — dopiero potem inwestuj w sprzęt.",
-      "durationInFrames": 466,
+      "narration": "Na pierwszy trening serio niczego nie musisz kupować. Wystarczą stare spodenki gimnastyczne i znoszona sportowa koszulka. Kickboxing trenujesz na boso albo w skarpetkach, więc butów nie potrzebujesz — przyda się tylko para klapek na przebieranie po treningu. Idź potrenować, zobacz czy ci się podoba, a sprzęt dokup spokojnie.",
+      "durationInFrames": 537,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-6.mp3"
     },
     {
@@ -99,7 +99,7 @@
       "context": "Wtedy warto wejść w specjalistyczny strój",
       "chapterLabel": "Kiedy upgrade",
       "narration": "Po dwóch, trzech miesiącach regularnego trenowania sam dokładnie wiesz czego ci brakuje. Lepszych spodenek, rashguarda, dłuższych skarpet do ochrony piszczeli. Wtedy kupujesz świadomie.",
-      "durationInFrames": 357,
+      "durationInFrames": 350,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-7.mp3"
     },
     {
@@ -117,7 +117,7 @@
       },
       "chapterLabel": "Porównanie",
       "narration": "Porównajmy to wprost. Zły strój to bawełna sto procent, za luźne albo za ciasne, krępujące ruch. Dobry strój to techniczne włókna, dopasowany krój i lekkość. Pierwszy odbierze ci trening. Drugi pozwoli ci się skupić na technice.",
-      "durationInFrames": 466,
+      "durationInFrames": 457,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-8.mp3"
     },
     {
@@ -143,7 +143,7 @@
       ],
       "chapterLabel": "Odzież",
       "narration": "Jeśli po kilku treningach chcesz wejść poziom wyżej, zacznij od dwóch rzeczy — technicznej góry i wygodnych spodenek. Tu masz cztery modele, które naprawdę pasują do kickboxingu i nie będą przeszkadzać ci w ruchu.",
-      "durationInFrames": 385,
+      "durationInFrames": 381,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-9.mp3"
     },
     {
@@ -158,8 +158,8 @@
       "subline": "Wejdź do sklepu →",
       "url": "sklep.letsfight.pl",
       "chapterLabel": "Wejdź do sklepu",
-      "narration": "Strój do kickboxingu, rashguardy, spodenki, ochraniacze — wszystko znajdziesz na sklep kropka letsfight kropka pl. Do zobaczenia na macie.",
-      "durationInFrames": 359,
+      "narration": "Strój do kickboxingu, rashguardy, spodenki, ochraniacze — wszystko znajdziesz w naszym sklepie online. Do zobaczenia na macie.",
+      "durationInFrames": 292,
       "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-10.mp3"
     }
   ]

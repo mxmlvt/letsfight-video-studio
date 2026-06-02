@@ -23,7 +23,7 @@
       "punchFrame": 95,
       "chapterLabel": "Od czego zacząć?",
       "narration": "Chcesz zacząć trenować sztuki walki, ale nie wiesz od czego? Wybierz dyscyplinę i po prostu pojaw się na zajęciach. Tyle wystarczy na początek.",
-      "durationInFrames": 278,
+      "durationInFrames": 254,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-0.mp3"
     },
     {
@@ -31,7 +31,7 @@
       "hook": "Większość ludzi nie zaczyna trenować nie dlatego, że nie da rady. Dlatego, że nie wie od czego zacząć.",
       "chapterLabel": "Co zatrzymuje ludzi",
       "narration": "Większość ludzi nie odpada od sztuk walki przez sam trening. Odpada wcześniej — bo nie wie, którą dyscyplinę wybrać. Bo myśli że trzeba kupić rękawice. Bo wmawia sobie że jest za stary albo za słaby. Pokażę ci, że żaden z tych powodów nie trzyma się kupy.",
-      "durationInFrames": 445,
+      "durationInFrames": 455,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-1.mp3"
     },
     {
@@ -40,7 +40,7 @@
       "subtext": "Co wybrać, gdzie iść, co kupić",
       "chapterLabel": "Temat odcinka",
       "narration": "Trzy decyzje czekają na ciebie przed pierwszym treningiem. Jaką dyscyplinę wybrać, gdzie iść i co kupić.",
-      "durationInFrames": 250,
+      "durationInFrames": 217,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-2.mp3"
     },
     {
@@ -61,13 +61,13 @@
         },
         {
           "icon": "🤼",
-          "text": "BJJ — walka w parterze i obrona"
+          "text": "BJJ — walka w parterze, dźwignie i duszenia"
         }
       ],
       "variant": "light",
       "chapterLabel": "Wybór dyscypliny",
-      "narration": "Boks to najprostszy start — postawa, praca nóg, dwa-trzy ciosy. Bez kopnięć, bez chwytów. Idealnie żeby załapać podstawy ruchu. Kickboxing dorzuca kopnięcia — więcej kondycji, więcej dynamiki. Karate to klasyka — dużo techniki i mentalnej dyscypliny. A BJJ to inna bajka — walka w parterze, świetne na samoobronę. MMA na razie odpuść — to mieszanka wszystkich, lepiej najpierw poznać jedną.",
-      "durationInFrames": 888,
+      "narration": "Boks to najprostszy start — postawa, praca nóg, dwa-trzy ciosy. Bez kopnięć, bez chwytów. Idealnie żeby załapać podstawy ruchu. Kickboxing dorzuca kopnięcia — więcej kondycji, więcej dynamiki. Karate to klasyka — dużo techniki i mentalnej dyscypliny. A BJJ to inna bajka — walka w parterze, dźwignie, duszenia. MMA na razie odpuść — to mieszanka wszystkich, lepiej najpierw poznać jedną.",
+      "durationInFrames": 845,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-3.mp3"
     },
     {
@@ -78,7 +78,7 @@
       "variant": "dark",
       "chapterLabel": "Klub czy dom",
       "narration": "Druga decyzja — gdzie. Wiem, że internet podpowiada kursy online, ale ja jestem zdania że pierwsze pół roku trzeba spędzić w klubie z trenerem. Dlaczego? Bo techniki uczonej z youtube nikt ci nie poprawi, a złe nawyki w sztukach walki to złe nawyki na całe życie.",
-      "durationInFrames": 493,
+      "durationInFrames": 499,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-4.mp3"
     },
     {
@@ -90,8 +90,8 @@
         "Możliwość jednorazowego treningu próbnego"
       ],
       "chapterLabel": "Dobry klub",
-      "narration": "Jak wybrać? Trzy rzeczy. Trener musi mieć przeszłość — albo zawodniczą, albo trenerską z papierami. Sala musi być czysta, sprzęt sprawny, atmosfera normalna. I trzecia, kluczowa: musi być możliwość treningu próbnego, na pojedynczy raz, bez umowy. Klub który nie daje takiej opcji ma coś do ukrycia.",
-      "durationInFrames": 593,
+      "narration": "Jak wybrać? Trzy rzeczy. Trener musi mieć przeszłość — albo zawodniczą, albo trenerską z papierami. Sala musi być czysta, sprzęt sprawny, atmosfera normalna. I trzecia rzecz, najważniejsza — sprawdź czy jest możliwość treningu próbnego, najlepiej bezpłatnego albo za niewielką opłatą. Jeśli klub go nie oferuje, dopytaj dlaczego — może masz inną opcję obok.",
+      "durationInFrames": 771,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-5.mp3"
     },
     {
@@ -103,8 +103,8 @@
         "Butelka wody i ręcznik"
       ],
       "chapterLabel": "Sprzęt na start",
-      "narration": "A teraz najmilsza wiadomość. Na pierwszy trening nie musisz kupować nic specjalnego. Wystarczy wygodny strój który już masz w szafie — stara koszulka i spodenki załatwią sprawę. Buty na zmianę dla higieny. Butelka wody. Ręcznik. Tyle. Rękawic większość klubów wypożycza.",
-      "durationInFrames": 548,
+      "narration": "A teraz najmilsza wiadomość. Na pierwszy trening nie musisz kupować nic specjalnego. Wystarczy wygodny strój, który już masz w szafie — stara koszulka i spodenki załatwią sprawę. Do tego buty na zmianę dla higieny, butelka wody i ręcznik. I tyle. Rękawice większość klubów wypożycza.",
+      "durationInFrames": 527,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-6.mp3"
     },
     {
@@ -114,12 +114,12 @@
       "context": "Pewność siebie pojawia się szybciej",
       "chapterLabel": "Pierwsze efekty",
       "narration": "Ile czekać na efekty? Po trzech miesiącach regularnych treningów ciało zaczyna się widocznie zmieniać. Ale ciekawostka — głowa zmienia się dużo szybciej. Pewność siebie, mniej stresu, lepszy sen pojawiają się już po kilku tygodniach.",
-      "durationInFrames": 483,
+      "durationInFrames": 455,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-7.mp3"
     },
     {
       "type": "products",
-      "headline": "Kiedy już chcesz własne rękawice",
+      "headline": "Twój pierwszy własny sprzęt",
       "products": [
         {
           "name": "Leone rękawice bokserskie THUNDER",
@@ -139,8 +139,8 @@
         }
       ],
       "chapterLabel": "Pierwsze rękawice",
-      "narration": "Kiedy po miesiącu, dwóch zdecydujesz że to twoja dyscyplina i chcesz własne rękawice — tu masz cztery modele, które pokrywają większość potrzeb. Od najbardziej podstawowych po te profesjonalne.",
-      "durationInFrames": 345,
+      "narration": "Kiedy po miesiącu, dwóch zdecydujesz, że to twoja dyscyplina, przychodzi czas na pierwszy własny sprzęt. Jeśli to boks albo kickboxing, zaczynasz od rękawic — tu cztery sprawdzone modele. Trenujesz BJJ albo karate? Wejdź na nasz sklep i sprawdź sprzęt dopasowany do twojej dyscypliny.",
+      "durationInFrames": 521,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-8.mp3"
     },
     {
@@ -155,8 +155,8 @@
       "subline": "Wejdź do sklepu →",
       "url": "sklep.letsfight.pl",
       "chapterLabel": "Wejdź do sklepu",
-      "narration": "Pamiętaj — nie musisz mieć wszystkiego na start. Najpierw idź potrenuj, sprawdź czy to dla ciebie, a sprzęt dokup spokojnie. Wszystko znajdziesz na sklep kropka letsfight kropka pl. Do zobaczenia na macie.",
-      "durationInFrames": 393,
+      "narration": "Pamiętaj — nie musisz mieć wszystkiego na start. Najpierw idź potrenuj, sprawdź czy to dla ciebie, a sprzęt dokup spokojnie. Wszystko znajdziesz w naszym sklepie online. Do zobaczenia na macie.",
+      "durationInFrames": 365,
       "audioFile": "/audio/nauka-sztuk-walki-pierwsze-kroki/scene-9.mp3"
     }
   ]

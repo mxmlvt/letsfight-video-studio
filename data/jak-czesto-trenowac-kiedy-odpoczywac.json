@@ -22,7 +22,7 @@
       "punchFrame": 95,
       "chapterLabel": "Paradoks treningu",
       "narration": "Trenujesz więcej, a robisz mniejsze postępy. Brzmi znajomo? To nie magia. To dlatego, że trening to tylko połowa równania. Druga połowa, której większość ignoruje, to odpoczynek.",
-      "durationInFrames": 396,
+      "durationInFrames": 369,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-0.mp3"
     },
     {
@@ -30,7 +30,7 @@
       "hook": "Mięśnie nie rosną na treningu. Rosną w nocy — kiedy śpisz.",
       "chapterLabel": "Fizjologia",
       "narration": "Mięśnie nie rosną podczas treningu. Trening to bodziec, ale właściwa praca dzieje się w nocy, kiedy śpisz. Twoja motywacja nie ma tu znaczenia — fizjologia działa tak czy inaczej.",
-      "durationInFrames": 327,
+      "durationInFrames": 324,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-1.mp3"
     },
     {
@@ -39,7 +39,7 @@
       "subtext": "Jak ułożyć balans dla realnych postępów",
       "chapterLabel": "Temat odcinka",
       "narration": "Zaraz omówimy cztery rzeczy — ile trenować, kiedy odpuścić, jak się regenerować i jak czytać własne ciało.",
-      "durationInFrames": 250,
+      "durationInFrames": 238,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-2.mp3"
     },
     {
@@ -49,7 +49,7 @@
       "context": "Po adaptacji można wejść na 4-5",
       "chapterLabel": "Częstotliwość",
       "narration": "Zaczynamy od liczb. Dwa, trzy treningi siłowe w tygodniu to optimum dla większości ludzi. Po kilku miesiącach adaptacji ciało wytrzyma cztery, pięć. Ale to nie znaczy, że więcej zawsze znaczy lepiej.",
-      "durationInFrames": 370,
+      "durationInFrames": 385,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-3.mp3"
     },
     {
@@ -62,7 +62,7 @@
       ],
       "chapterLabel": "Sygnały przetrenowania",
       "narration": "Jak rozpoznać, że przesadzasz? Są trzy sygnały. Po pierwsze — budzisz się zmęczony nawet po dniu wolnym. Po drugie — forma idzie w dół zamiast w górę, mimo że trenujesz więcej. Po trzecie — pogarsza się sen, gorsze jest samopoczucie, znika motywacja. Jeśli widzisz dwa z trzech, zwolnij na tydzień.",
-      "durationInFrames": 640,
+      "durationInFrames": 738,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-4.mp3"
     },
     {
@@ -73,7 +73,7 @@
       "variant": "dark",
       "chapterLabel": "Sen",
       "narration": "Najtańsza poprawka, którą większość ludzi ignoruje, to po prostu sen. Siedem do dziewięciu godzin nie jest luksusem dla zawodników — to fundament regeneracji. Pięć godzin snu kasuje połowę efektów twojego najlepszego tygodnia treningów.",
-      "durationInFrames": 408,
+      "durationInFrames": 421,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-5.mp3"
     },
     {
@@ -86,7 +86,7 @@
       ],
       "chapterLabel": "Aktywny odpoczynek",
       "narration": "Dzień wolny od treningu nie musi oznaczać kanapy. Spacer, joga, basen — lekka aktywność przyspiesza regenerację. Krew płynie szybciej, mięśnie się dotleniają, tkanki naprawiają się szybciej. Pełny bezruch robi odwrotnie — sztywnieją mięśnie i krążenie zwalnia.",
-      "durationInFrames": 497,
+      "durationInFrames": 568,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-6.mp3"
     },
     {
@@ -109,7 +109,7 @@
       "variant": "light",
       "chapterLabel": "Co łatwo poprawić",
       "narration": "Trzy rzeczy, które łatwo poprawić, jeśli chcesz realnie ruszyć z postępami. Po pierwsze sen, siedem do dziewięciu godzin. Po drugie dieta z odpowiednią ilością białka i warzyw. Po trzecie aktywny odpoczynek w dni wolne. Kiedy te trzy elementy masz ogarnięte, twój trening zaczyna pracować dużo lepiej.",
-      "durationInFrames": 558,
+      "durationInFrames": 579,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-7.mp3"
     },
     {
@@ -127,7 +127,7 @@
       },
       "chapterLabel": "Porównanie",
       "narration": "Porównajmy to wprost. Strategia więcej to codzienne katowanie, mało snu i brak regeneracji. Efekt to stagnacja, kontuzje, frustracja. Strategia mądrzej to trening plus sen plus dieta plus odpoczynek. Efektem są ciągłe postępy bez wypalenia. Druga zawsze wygrywa na dłuższą metę.",
-      "durationInFrames": 635,
+      "durationInFrames": 670,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-8.mp3"
     },
     {
@@ -153,7 +153,7 @@
       ],
       "chapterLabel": "Sprzęt",
       "narration": "Kiedy już ułożysz sobie plan, sprzęt nie może być słabym punktem. Tu masz cztery sprawdzone modele rękawic, które wytrzymają twój roczny grafik treningów.",
-      "durationInFrames": 275,
+      "durationInFrames": 274,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-9.mp3"
     },
     {
@@ -168,8 +168,8 @@
       "subline": "Wejdź do sklepu →",
       "url": "sklep.letsfight.pl",
       "chapterLabel": "Wejdź do sklepu",
-      "narration": "Trenuj mądrze, śpij dobrze, jedz prawidłowo — a sprzęt znajdziesz u nas. Wejdź na sklep kropka letsfight kropka pl. Do zobaczenia na sali.",
-      "durationInFrames": 274,
+      "narration": "Trenuj mądrze, śpij dobrze, jedz prawidłowo. A sprzęt? Znajdziesz w naszym sklepie online. Do zobaczenia na sali.",
+      "durationInFrames": 260,
       "audioFile": "/audio/jak-czesto-trenowac-kiedy-odpoczywac/scene-10.mp3"
     }
   ]

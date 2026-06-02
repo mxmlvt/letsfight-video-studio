@@ -22,7 +22,7 @@
       "punchFrame": 95,
       "chapterLabel": "Trening w domu",
       "narration": "Nie możesz iść do klubu? Albo nie ma w okolicy? Da się trenować technikę w domu, i to całkiem dobrze. Wystarczy trzydzieści minut, kawałek wolnej podłogi i głowa.",
-      "durationInFrames": 298,
+      "durationInFrames": 323,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-0.mp3"
     },
     {
@@ -30,7 +30,7 @@
       "hook": "Większość zawodników świata trenuje technikę przed lustrem. To nie przypadek.",
       "chapterLabel": "Shadowboxing",
       "narration": "Coś co zaskakuje początkujących — większość zawodników na świecie, nawet ci w UFC, część każdego treningu spędza przed lustrem. To nie ozdoba. To podstawowe narzędzie do polerowania techniki.",
-      "durationInFrames": 362,
+      "durationInFrames": 369,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-1.mp3"
     },
     {
@@ -39,7 +39,7 @@
       "subtext": "30 minut, minimalny sprzęt",
       "chapterLabel": "Temat odcinka",
       "narration": "Pokażę ci konkretny plan na trzydzieści minut. Wyjaśnię, co po czym idzie i dlaczego właśnie w tej kolejności.",
-      "durationInFrames": 205,
+      "durationInFrames": 213,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-2.mp3"
     },
     {
@@ -52,7 +52,7 @@
       ],
       "chapterLabel": "Rozgrzewka",
       "narration": "Zaczynasz od rozgrzewki — pięć do dziesięciu minut. Robisz pajacyki, skoki, krążenia ramion. Stawy muszą się obudzić, zanim ruszysz w technikę. Skakanka jeśli masz, jeśli nie — biegnij w miejscu. Celem jest lekkie spocenie się przed właściwym treningiem.",
-      "durationInFrames": 504,
+      "durationInFrames": 501,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-3.mp3"
     },
     {
@@ -65,7 +65,7 @@
       ],
       "chapterLabel": "Shadowboxing",
       "narration": "Główna część treningu to shadowboxing. Robisz trzy rundy po dwie minuty, przed lustrem. Idź powoli, czysto, technicznie. Wyobraź sobie przeciwnika, pracuj nad pracą nóg, nad gardą, nad płynnymi przejściami między ciosami. To moment, w którym najszybciej rozwijasz technikę.",
-      "durationInFrames": 670,
+      "durationInFrames": 661,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-4.mp3"
     },
     {
@@ -78,7 +78,7 @@
       ],
       "chapterLabel": "Siła",
       "narration": "Po technice przychodzi kondycja i siła. Robisz pompki, przysiady, brzuszki — trzy serie każdego ćwiczenia. Bez sprzętu, na własnej masie ciała. To wystarczy, żeby utrzymać formę między treningami w klubie.",
-      "durationInFrames": 414,
+      "durationInFrames": 384,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-5.mp3"
     },
     {
@@ -89,7 +89,7 @@
       "variant": "dark",
       "chapterLabel": "Sprzęt zastępczy",
       "narration": "Co jeśli chcesz więcej? Stolik albo solidne krzesło — masz ławeczkę do dipów. Butelki z wodą — masz hantle. Schody w bloku — masz interwałowy trening kondycyjny. Nie potrzebujesz domowej siłowni żeby zrobić ciężki trening.",
-      "durationInFrames": 504,
+      "durationInFrames": 491,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-6.mp3"
     },
     {
@@ -99,7 +99,7 @@
       "context": "Wystarczą żeby utrzymać formę między klubem",
       "chapterLabel": "Częstotliwość",
       "narration": "Ile takich treningów w tygodniu? Trzy. Tyle żeby utrzymać formę, bez ryzyka przetrenowania. Idealne uzupełnienie klubu — albo całość, jeśli klub na ten moment nie jest opcją.",
-      "durationInFrames": 375,
+      "durationInFrames": 396,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-7.mp3"
     },
     {
@@ -122,7 +122,7 @@
       "variant": "light",
       "chapterLabel": "Śledzenie postępów",
       "narration": "Jak wiedzieć że robisz postępy, kiedy nie ma trenera? Trzy narzędzia. Nagrywaj się telefonem — zobaczysz błędy których nie czujesz. Prowadź krótki dziennik treningowy — ile rund, jakie kombinacje. I lustro — to twój najlepszy trener w domu.",
-      "durationInFrames": 642,
+      "durationInFrames": 587,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-8.mp3"
     },
     {
@@ -148,7 +148,7 @@
       ],
       "chapterLabel": "Rękawice",
       "narration": "Jedna rzecz, która wynosi trening domowy na wyższy poziom, to własne rękawice. Nawet do shadowboxingu, bo uczą cię trzymać gardę i dodają realizmu pracy. Pokazuję ci cztery sprawdzone modele.",
-      "durationInFrames": 362,
+      "durationInFrames": 329,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-9.mp3"
     },
     {
@@ -163,8 +163,8 @@
       "subline": "Wejdź do sklepu →",
       "url": "sklep.letsfight.pl",
       "chapterLabel": "Wejdź do sklepu",
-      "narration": "Niezależnie od tego, czy trenujesz w klubie czy w salonie, dobry sprzęt robi różnicę. Wejdź na sklep kropka letsfight kropka pl. Do zobaczenia na treningu.",
-      "durationInFrames": 293,
+      "narration": "Niezależnie od tego, czy trenujesz w klubie czy w salonie, dobry sprzęt robi różnicę. Wszystko znajdziesz w naszym sklepie online. Do zobaczenia na treningu.",
+      "durationInFrames": 281,
       "audioFile": "/audio/jak-cwiczyc-technike-w-domu/scene-10.mp3"
     }
   ]

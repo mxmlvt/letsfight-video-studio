@@ -42,13 +42,10 @@ function normalizePolishText(text: string): string {
     .replace(/(\d+)\s(\d{3})/g, "$1$2")
     // Specyficzne frazy
     .replace(/\b24\s+godzin\b/g, "dwadzieścia cztery godziny")
-    // Skróty — konsekwentnie polskie nazwy liter (kanał polski, polska publika).
-    // Mieszanie PL/EN (np. "bedżidżej") brzmi jak bełkot.
-    .replace(/\bMMA\b/g, "em em a")
+    // Skróty — klient nie lubi spelling-out po literach ("em em a" zgrzyta).
+    // Zostawiamy TTS żeby przeczytał natywnie (multilingual_v2 zna te skróty).
+    // Jedyny wyjątek: BJJ — bo bez spell-outu wychodzi "bidżidżej" mieszane PL/EN.
     .replace(/\bBJJ\b/g, "be jot jot")
-    .replace(/\bKSW\b/g, "ka es wu")
-    .replace(/\bUFC\b/g, "u ef ce")
-    .replace(/\bRDX\b/g, "er de iks")
     // URL fixes
     .replace(/([a-z0-9]+)\.pl\b/gi, "$1 kropka pl")
     // Czyszczenie
@@ -195,10 +192,12 @@ export async function generateVoiceForScript(script: VideoScript): Promise<Video
     console.log(`\nScena ${i + 1}/${script.scenes.length} [${scene.type}]`);
     const durationSec = await generateAudio(narration, audioFile);
 
-    // Czas trwania = audio + 1.6s ciszy po narracji (płynne przejścia)
-    // Minimum 90 klatek (3s) żeby animacje zdążyły się rozegrać
+    // Czas trwania = audio + ogon ciszy (płynne przejścia)
+    // Outro skracamy do 0.5s żeby nie wisieć przez 10s na statycznej karcie URL
+    // (klient zwrócił uwagę że końcówki są za długie).
+    const tailSec = scene.type === "outro" ? 0.5 : 1.6;
     const durationInFrames = Math.max(
-      Math.ceil((durationSec + 1.6) * FPS),
+      Math.ceil((durationSec + tailSec) * FPS),
       90
     );
 

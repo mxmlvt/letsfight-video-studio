@@ -23,7 +23,7 @@
       "punchFrame": 95,
       "chapterLabel": "Ile trenować?",
       "narration": "Ile razy w tygodniu musisz trenować kickboxing, żeby naprawdę zacząć robić postępy? Krótka odpowiedź — to zależy. Dłuższą odpowiedź, razem z konkretnym planem, dostaniesz w tym filmie.",
-      "durationInFrames": 378,
+      "durationInFrames": 345,
       "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-0.mp3"
     },
     {
@@ -31,7 +31,7 @@
       "hook": "Większość ludzi popełnia ten sam błąd — albo trenuje za rzadko i nie widzi efektów, albo za często i wpada w przetrenowanie.",
       "chapterLabel": "Najczęstszy błąd",
       "narration": "Większość ludzi popełnia jeden z dwóch błędów. Albo trenują za rzadko i frustrują się brakiem efektów. Albo katują się codziennie i w trzy miesiące mają dość. Jest złoty środek — tylko zależy od tego, na jakim jesteś poziomie.",
-      "durationInFrames": 416,
+      "durationInFrames": 432,
       "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-1.mp3"
     },
     {
@@ -53,7 +53,7 @@
       ],
       "chapterLabel": "Początkujący",
       "narration": "Jeśli dopiero zaczynasz — wystarczą dwa treningi w tygodniu. Wiem, że to brzmi mało. Ale to dokładnie tyle, żeby ciało zdążyło się zaadaptować, a głowa zapamiętała technikę. Trzy razy w pierwszym miesiącu i ciało wystawi ci rachunek za przeciążenie.",
-      "durationInFrames": 468,
+      "durationInFrames": 426,
       "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-3.mp3"
     },
     {
@@ -66,7 +66,7 @@
       ],
       "chapterLabel": "Średniozaawansowani",
       "narration": "Po roku regularnego trenowania możesz spokojnie wejść na trzy, cztery razy w tygodniu. Na tym etapie warto dzielić treningi — jeden czysto techniczny, jeden sparingowy, jeden kondycyjny. Mózg lubi różnorodność, a ciało nie lubi powtarzać tego samego dzień w dzień.",
-      "durationInFrames": 476,
+      "durationInFrames": 500,
       "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-4.mp3"
     },
     {
@@ -87,7 +87,7 @@
       "variant": "dark",
       "chapterLabel": "Regeneracja",
       "narration": "I tu jest rzecz, którą większość początkujących ignoruje. Mięśnie nie rosną podczas treningu. Rosną podczas snu i odpoczynku. Bez tego nie ma postępów — jest tylko zmęczenie.",
-      "durationInFrames": 329,
+      "durationInFrames": 341,
       "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-6.mp3"
     },
     {
@@ -100,7 +100,7 @@
       ],
       "chapterLabel": "Sygnały ostrzegawcze",
       "narration": "Jak rozpoznać że przesadzasz? Po pierwsze — budzisz się zmęczony, nawet po dniu wolnym. Po drugie — forma idzie w dół, mimo że trenujesz więcej. Po trzecie — sen pogarsza się, nastrój opada. Jeśli widzisz dwa z trzech, zwolnij na tydzień.",
-      "durationInFrames": 533,
+      "durationInFrames": 505,
       "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-7.mp3"
     },
     {
@@ -118,7 +118,7 @@
       },
       "chapterLabel": "Ilość vs jakość",
       "narration": "Porównanie jest proste. Codzienny trening bez planu i regeneracji to zjazd w dół — przetrenowanie, kontuzje, frustracja. Regularność z odpoczynkiem to powolny ale ciągły wzrost. Drugie podejście zawsze wygrywa na dłuższą metę.",
-      "durationInFrames": 435,
+      "durationInFrames": 473,
       "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-8.mp3"
     },
     {
@@ -144,7 +144,7 @@
       ],
       "chapterLabel": "Sprzęt na start",
       "narration": "Jeśli właśnie zaczynasz i nie chcesz wypożyczać przepoconych rękawic z klubu — masz cztery sprawdzone modele do wyboru. Od najbardziej podstawowych aż po te profesjonalne.",
-      "durationInFrames": 318,
+      "durationInFrames": 320,
       "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-9.mp3"
     },
     {
@@ -159,8 +159,8 @@
       "subline": "Wejdź do sklepu →",
       "url": "sklep.letsfight.pl",
       "chapterLabel": "Wejdź do sklepu",
-      "narration": "Dobry trening zaczyna się od dobrego sprzętu. Wejdź na sklep kropka letsfight kropka pl, wybierz to co pasuje do twojej dyscypliny — i do zobaczenia na macie.",
-      "durationInFrames": 306,
+      "narration": "Dobry trening zaczyna się od dobrego sprzętu. Zajrzyj do naszego sklepu i wybierz coś, co pasuje do twojej dyscypliny. Do zobaczenia na macie.",
+      "durationInFrames": 263,
       "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-10.mp3"
     }
   ]

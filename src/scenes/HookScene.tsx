@@ -57,16 +57,7 @@ export const HookScene: React.FC<{ data: HookSceneData }> = ({ data }) => {
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
   );
 
-  const xProgress = spring({
-    frame: frame - punchAt,
-    fps,
-    config: { stiffness: 700, damping: 9, mass: 0.4 },
-  });
-  const xScale = interpolate(xProgress, [0, 1], [0, 1]);
-  const xOpacity = interpolate(frame, [punchAt, punchAt + 4], [0, 1], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
+  // xProgress/xScale/xOpacity usunięte razem z overlayem ✕ — patrz komentarz w JSX
 
   const shakeX = interpolate(
     frame,
@@ -223,37 +214,9 @@ export const HookScene: React.FC<{ data: HookSceneData }> = ({ data }) => {
             {(data as any).icon ?? "🥊"}
           </div>
 
-          {/* ❌ overlay */}
-          <div
-            style={{
-              position: "absolute",
-              top: -12,
-              right: -20,
-              width: 80,
-              height: 80,
-              borderRadius: "50%",
-              background: colors.teal,
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              boxShadow: `0 4px 24px rgba(217,28,42,0.5)`,
-              opacity: xOpacity,
-              transform: `scale(${xScale})`,
-              transformOrigin: "center center",
-            }}
-          >
-            <span
-              style={{
-                color: "#fff",
-                fontSize: 42,
-                fontWeight: fonts.weights.bold,
-                lineHeight: 1,
-                marginTop: -2,
-              }}
-            >
-              ✕
-            </span>
-          </div>
+          {/* Klient zauważył że ✕ na ikonie wygląda jak „nie trenuj X"
+              przy pozytywnych pytaniach typu „Dlaczego warto trenować?".
+              Wycięte. Sam punch + scale ikony to wystarczający efekt. */}
         </div>
 
         {/* Resolution */}

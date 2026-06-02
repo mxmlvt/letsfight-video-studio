@@ -22,7 +22,7 @@
       "punchFrame": 95,
       "chapterLabel": "Co zjeść?",
       "narration": "Co zjeść przed treningiem? To, co znajdzie się na twoim talerzu dwie godziny wcześniej, decyduje o tym, jak będziesz wyglądał na ostatniej rundzie. Konkrety pokażę ci w tym filmie.",
-      "durationInFrames": 290,
+      "durationInFrames": 313,
       "audioFile": "/audio/co-zjesc-przed-treningiem/scene-0.mp3"
     },
     {
@@ -30,7 +30,7 @@
       "hook": "Pusty żołądek i pełny żołądek — dwa skrajne sposoby na zepsucie sobie treningu.",
       "chapterLabel": "Dwa skrajne błędy",
       "narration": "Pusty żołądek przed treningiem to opadnięcie energii w połowie. Pełny — to zgaga i ciężar w brzuchu. Oba podejścia psują ci godzinę pracy na sali. Pokażę ci jak trafić w sam środek.",
-      "durationInFrames": 365,
+      "durationInFrames": 360,
       "audioFile": "/audio/co-zjesc-przed-treningiem/scene-1.mp3"
     },
     {
@@ -39,7 +39,7 @@
       "subtext": "Konkretne posiłki, konkretne godziny",
       "chapterLabel": "Temat odcinka",
       "narration": "Mamy trzy makroskładniki, dwie pory dnia i jeden cel — być w formie, kiedy stajesz na sali.",
-      "durationInFrames": 203,
+      "durationInFrames": 192,
       "audioFile": "/audio/co-zjesc-przed-treningiem/scene-2.mp3"
     },
     {
@@ -62,7 +62,7 @@
       "variant": "light",
       "chapterLabel": "Makroskładniki",
       "narration": "Twój posiłek przedtreningowy ma trzy filary. Węglowodany to paliwo, które zużywasz w czasie wysiłku. Białko to budulec, który naprawia mięśnie po treningu. Tłuszcze to długa, stabilna energia. Wszystkie trzy są potrzebne.",
-      "durationInFrames": 412,
+      "durationInFrames": 427,
       "audioFile": "/audio/co-zjesc-przed-treningiem/scene-3.mp3"
     },
     {
@@ -75,7 +75,7 @@
       ],
       "chapterLabel": "Śniadanie",
       "narration": "Konkretny przykład na rano to owsianka z bananem. To klasyk i nie bez powodu. Owsianka daje wolne węglowodany, które uwalniają energię stopniowo. Banan dorzuca potas, który pracujące mięśnie kochają. Zjedz dwie, trzy godziny przed treningiem.",
-      "durationInFrames": 487,
+      "durationInFrames": 452,
       "audioFile": "/audio/co-zjesc-przed-treningiem/scene-4.mp3"
     },
     {
@@ -88,7 +88,7 @@
       ],
       "chapterLabel": "Obiad",
       "narration": "Trenujesz po pracy? Idealny obiad to makaron ze szpinakiem. Węglowodany w makaronie utrzymają cię na rundach przez całą sesję. Szpinak dorzuca żelazo i witaminy. Co ważne — to lekkie danie, więc nie zalega ci w żołądku.",
-      "durationInFrames": 430,
+      "durationInFrames": 421,
       "audioFile": "/audio/co-zjesc-przed-treningiem/scene-5.mp3"
     },
     {
@@ -98,7 +98,7 @@
       "context": "Albo lekki posiłek 1 godzinę wcześniej",
       "chapterLabel": "Timing",
       "narration": "Kiedy zjeść? Najlepiej dwie do trzech godzin przed treningiem. Jeśli nie zdążysz, zjedz coś lekkiego godzinę wcześniej — banan, jogurt, garść migdałów. Trening na pusty żołądek po pracy to przepis na opadnięcie energii w piętnastej minucie.",
-      "durationInFrames": 470,
+      "durationInFrames": 414,
       "audioFile": "/audio/co-zjesc-przed-treningiem/scene-6.mp3"
     },
     {
@@ -109,7 +109,7 @@
       "variant": "dark",
       "chapterLabel": "Nawodnienie",
       "narration": "I nawodnienie — często niedoceniany element. Przed lekkim treningiem wystarczy woda mineralna. Przy intensywnym, długim treningu sięgnij po izotonik. Dorzuca elektrolity, które tracisz z potem.",
-      "durationInFrames": 395,
+      "durationInFrames": 362,
       "audioFile": "/audio/co-zjesc-przed-treningiem/scene-7.mp3"
     },
     {
@@ -142,8 +142,8 @@
       "subline": "Wejdź do sklepu →",
       "url": "sklep.letsfight.pl",
       "chapterLabel": "Wejdź do sklepu",
-      "narration": "Dobre jedzenie załatwia połowę sprawy. Drugą połowę robi sprzęt. Wszystko czego potrzebujesz znajdziesz na sklep kropka letsfight kropka pl. Do zobaczenia na macie.",
-      "durationInFrames": 307,
+      "narration": "Dobre jedzenie załatwia połowę sprawy. Drugą połowę robi sprzęt. Wszystko czego potrzebujesz znajdziesz w naszym sklepie online. Do zobaczenia na macie.",
+      "durationInFrames": 280,
       "audioFile": "/audio/co-zjesc-przed-treningiem/scene-9.mp3"
     }
   ]

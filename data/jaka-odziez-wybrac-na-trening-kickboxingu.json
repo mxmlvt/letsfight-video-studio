@@ -1,0 +1,166 @@
+{
+  "title": "Jaką odzież wybrać na trening kickboxingu?",
+  "slug": "jaka-odziez-wybrac-na-trening-kickboxingu",
+  "youtubeDesc": "Odzież do kickboxingu to nie kosmetyka — źle dobrany strój krępuje ruchy, przemaka i zniechęca do treningu. W tym filmie pokazujemy co naprawdę ma znaczenie, a za co nie warto przepłacać.\n\n✅ Dwie cechy które musi mieć każdy strój: swoboda i termoregulacja\n✅ Czemu czysta bawełna to najgorszy wybór\n✅ Co kupić na pierwszy trening (nic)\n✅ Kiedy warto wejść w dedykowaną odzież sportową",
+  "youtubeBullets": [
+    "Najważniejsze: swoboda ruchów + odprowadzanie potu",
+    "Spandex, elastan, poliester — twoi przyjaciele",
+    "Czysta bawełna trzyma wilgoć i ciąży",
+    "Rashguard to świetny upgrade po pierwszych miesiącach"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "question": "Co założyć na pierwszy trening kickboxingu?",
+      "resolution": "Nie potrzebujesz drogich marek. Potrzebujesz dwóch konkretnych rzeczy.",
+      "badges": [
+        "Kickboxing",
+        "Strój",
+        "Komfort"
+      ],
+      "icon": "👕",
+      "punchFrame": 95,
+      "chapterLabel": "Co na trening?",
+      "narration": "Co założyć na pierwszy trening kickboxingu? Nie musisz wydawać setek na drogie marki. Wystarczy że strój spełnia dwa proste warunki — zaraz ci je pokażę.",
+      "durationInFrames": 289,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-0.mp3"
+    },
+    {
+      "type": "intro",
+      "hook": "Źle dobrany strój potrafi zepsuć trening tak samo skutecznie jak słabo dobrane buty zepsują bieg.",
+      "chapterLabel": "Czemu strój jest ważny",
+      "narration": "Źle dobrany strój potrafi zepsuć trening tak samo skutecznie jak słabe buty zepsują bieg. Krępuje ruchy. Trzyma pot. Powoduje otarcia. A jednocześnie nie potrzebujesz na to topowych marek za kosmiczne pieniądze.",
+      "durationInFrames": 433,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-1.mp3"
+    },
+    {
+      "type": "title",
+      "text": "Dwie rzeczy, które się liczą",
+      "subtext": "Swoboda ruchu i termoregulacja",
+      "chapterLabel": "Temat odcinka",
+      "narration": "Cały temat sprowadza się do dwóch rzeczy. Jak strój radzi sobie z twoim ruchem i jak radzi sobie z twoim potem.",
+      "durationInFrames": 232,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-2.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Swoboda ruchów to podstawa",
+      "bullets": [
+        "Wysokie kopnięcia wymagają elastycznych spodni",
+        "Spandex, elastan — szukaj tych włókien",
+        "Za luźne też źle — zaczepi się przy kopnięciu"
+      ],
+      "chapterLabel": "Swoboda",
+      "narration": "Kickboxing to wysokie kopnięcia, dynamiczne ciosy, praca nóg. Twój strój musi za tym nadążać. Szukaj na metce słów spandex albo elastan — to one dają rozciągliwość. Z drugiej strony, za luźne ubrania też przeszkadzają. Workowate spodenki zaczepią się przy pierwszym wyższym kopnięciu.",
+      "durationInFrames": 542,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-3.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Termoregulacja — wróg ma na imię bawełna",
+      "bullets": [
+        "Poliester odprowadza wilgoć od ciała",
+        "Bawełna trzyma pot, robi się ciężka",
+        "Oddychające mieszanki to bezpieczny wybór"
+      ],
+      "chapterLabel": "Termoregulacja",
+      "narration": "Druga rzecz: pot. Po dwudziestu minutach intensywnego treningu pocisz się tak, że stara bawełniana koszulka waży dwa kilo. Poliester i mieszanki techniczne odprowadzają wilgoć od ciała. Czysta bawełna ją trzyma. Nie potrzebujesz najdroższej technologii, ale unikaj bawełny sto procent — to najgorszy wybór.",
+      "durationInFrames": 554,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-4.mp3"
+    },
+    {
+      "type": "visual",
+      "icon": "💰",
+      "headline": "Czy musi być drogo?",
+      "subtext": "Krótka odpowiedź: nie",
+      "variant": "dark",
+      "chapterLabel": "Czy drogo",
+      "narration": "Częste pytanie — czy musi być drogo? Krótka odpowiedź: nie. Dłuższa: zdecydowanie nie.",
+      "durationInFrames": 218,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-5.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Co kupić na pierwszy trening?",
+      "bullets": [
+        "Wygodne spodenki sportowe które już masz",
+        "Sportowa koszulka oddychająca",
+        "Buty na zmianę i butelka wody"
+      ],
+      "chapterLabel": "Pierwszy trening",
+      "narration": "Na pierwszy trening serio niczego nie musisz kupować. Wystarczą stare spodenki gimnastyczne, znoszona sportowa koszulka, buty na zmianę dla higieny. I tyle. Idź potrenować, zobacz czy ci się podoba — dopiero potem inwestuj w sprzęt.",
+      "durationInFrames": 466,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-6.mp3"
+    },
+    {
+      "type": "stat",
+      "number": "2-3",
+      "label": "miesiące i poznasz swoje potrzeby",
+      "context": "Wtedy warto wejść w specjalistyczny strój",
+      "chapterLabel": "Kiedy upgrade",
+      "narration": "Po dwóch, trzech miesiącach regularnego trenowania sam dokładnie wiesz czego ci brakuje. Lepszych spodenek, rashguarda, dłuższych skarpet do ochrony piszczeli. Wtedy kupujesz świadomie.",
+      "durationInFrames": 357,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-7.mp3"
+    },
+    {
+      "type": "comparison",
+      "title": "Strój dobry vs zły",
+      "left": {
+        "label": "Zły wybór",
+        "value": "Krępuje",
+        "note": "Czysta bawełna, za luźne lub za ciasne"
+      },
+      "right": {
+        "label": "Dobry wybór",
+        "value": "Pracuje",
+        "note": "Techniczne włókna, dopasowany krój, lekkość"
+      },
+      "chapterLabel": "Porównanie",
+      "narration": "Porównajmy to wprost. Zły strój to bawełna sto procent, za luźne albo za ciasne, krępujące ruch. Dobry strój to techniczne włókna, dopasowany krój i lekkość. Pierwszy odbierze ci trening. Drugi pozwoli ci się skupić na technice.",
+      "durationInFrames": 466,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-8.mp3"
+    },
+    {
+      "type": "products",
+      "headline": "Odzież, od której warto zacząć",
+      "products": [
+        {
+          "name": "Extreme Hobby Rashguard Black Armour",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/b180ff9cbd7f931ac1cbc8b210eccab5/pol_pl_Extreme-Hobby-Rashguard-Black-Armour-456_1.webp"
+        },
+        {
+          "name": "Octagon Rashguard PREMIUM Kickboxing Family",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/338742db55999139cd7415eaa1db7f2f/pol_pl_Octagon-Rashguard-PREMIUM-Kickboxing-Family-500_2.webp"
+        },
+        {
+          "name": "Leone Spodenki bokserskie Kick/Thai czerwone",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/4414849c4f1f4482690fcac501a4ff9b/pol_pl_Leone-Spodenki-bokserskie-Kick-Thai-czerwone-482_1.webp"
+        },
+        {
+          "name": "Extreme Hobby Spodenki Muay Thai Black Armour",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/ebba9455a85f265fdea2325b569332ad/pol_pl_Extreme-Hobby-Spodenki-Muay-Thai-Black-Armour-466_1.webp"
+        }
+      ],
+      "chapterLabel": "Odzież",
+      "narration": "Jeśli po kilku treningach chcesz wejść poziom wyżej, zacznij od dwóch rzeczy — technicznej góry i wygodnych spodenek. Tu masz cztery modele, które naprawdę pasują do kickboxingu i nie będą przeszkadzać ci w ruchu.",
+      "durationInFrames": 385,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-9.mp3"
+    },
+    {
+      "type": "outro",
+      "cta": "Wejdź do sklepu Let's Fight",
+      "headline": "Strój do treningu znajdziesz w sklepie",
+      "benefits": [
+        "Techniczne tkaniny do sportów walki",
+        "Szybka wysyłka pod twoje drzwi",
+        "Bezpieczne zwroty do 14 dni"
+      ],
+      "subline": "Wejdź do sklepu →",
+      "url": "sklep.letsfight.pl",
+      "chapterLabel": "Wejdź do sklepu",
+      "narration": "Strój do kickboxingu, rashguardy, spodenki, ochraniacze — wszystko znajdziesz na sklep kropka letsfight kropka pl. Do zobaczenia na macie.",
+      "durationInFrames": 359,
+      "audioFile": "/audio/jaka-odziez-wybrac-na-trening-kickboxingu/scene-10.mp3"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "title": "Jak często trenować kickboxing? Plan dla każdego poziomu",
+  "slug": "jak-czesto-trenowac-kickboxing",
+  "youtubeDesc": "Ile treningów kickboxingu w tygodniu wystarczy, żeby robić postępy bez przetrenowania? W tym filmie pokazujemy dokładnie — ile razy ćwiczyć na każdym poziomie zaawansowania i kiedy odpuścić.\n\n✅ Plan treningowy dla początkujących, średniozaawansowanych i zawodowców\n✅ Jak rozpoznać przetrenowanie zanim cię dopadnie\n✅ Regeneracja — czemu jest równie ważna jak sam trening\n✅ Przykładowy tygodniowy rozkład zajęć",
+  "youtubeBullets": [
+    "Początkujący: 1-2 razy w tygodniu",
+    "Średniozaawansowani: 3-4 razy w tygodniu",
+    "Zawodowcy: 5-6 razy lub codziennie",
+    "Bez regeneracji nie ma postępu — to nie opinia, to fizjologia"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "question": "Ile razy w tygodniu trenować kickboxing, żeby robić postępy?",
+      "resolution": "Dwa razy na start. Cztery po roku. Z głową przez całą drogę.",
+      "badges": [
+        "Kickboxing",
+        "Boks",
+        "MMA",
+        "Muay Thai"
+      ],
+      "icon": "🥊",
+      "punchFrame": 95,
+      "chapterLabel": "Ile trenować?",
+      "narration": "Ile razy w tygodniu musisz trenować kickboxing, żeby naprawdę zacząć robić postępy? Krótka odpowiedź — to zależy. Dłuższą odpowiedź, razem z konkretnym planem, dostaniesz w tym filmie.",
+      "durationInFrames": 378,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-0.mp3"
+    },
+    {
+      "type": "intro",
+      "hook": "Większość ludzi popełnia ten sam błąd — albo trenuje za rzadko i nie widzi efektów, albo za często i wpada w przetrenowanie.",
+      "chapterLabel": "Najczęstszy błąd",
+      "narration": "Większość ludzi popełnia jeden z dwóch błędów. Albo trenują za rzadko i frustrują się brakiem efektów. Albo katują się codziennie i w trzy miesiące mają dość. Jest złoty środek — tylko zależy od tego, na jakim jesteś poziomie.",
+      "durationInFrames": 416,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-1.mp3"
+    },
+    {
+      "type": "title",
+      "text": "Ile razy trenować?",
+      "subtext": "Plan dla początkujących, średniozaawansowanych i zawodowców",
+      "chapterLabel": "Temat odcinka",
+      "narration": "Rozłożymy to na trzy poziomy zaawansowania. Każdy ma własny rytm.",
+      "durationInFrames": 154,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-2.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Początkujący — 1 do 2 razy w tygodniu",
+      "bullets": [
+        "Czas na naukę techniki — postawa, gardy, ciosy",
+        "Ciało się adaptuje, ryzyko kontuzji spada",
+        "Dwa treningi w tygodniu wystarczają na widoczne efekty"
+      ],
+      "chapterLabel": "Początkujący",
+      "narration": "Jeśli dopiero zaczynasz — wystarczą dwa treningi w tygodniu. Wiem, że to brzmi mało. Ale to dokładnie tyle, żeby ciało zdążyło się zaadaptować, a głowa zapamiętała technikę. Trzy razy w pierwszym miesiącu i ciało wystawi ci rachunek za przeciążenie.",
+      "durationInFrames": 468,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-3.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Średniozaawansowani — 3 do 4 razy",
+      "bullets": [
+        "Podstawowe techniki masz w pamięci mięśniowej",
+        "Możesz dzielić treningi: technika, sparing, kondycja",
+        "Większa różnorodność = szybszy rozwój"
+      ],
+      "chapterLabel": "Średniozaawansowani",
+      "narration": "Po roku regularnego trenowania możesz spokojnie wejść na trzy, cztery razy w tygodniu. Na tym etapie warto dzielić treningi — jeden czysto techniczny, jeden sparingowy, jeden kondycyjny. Mózg lubi różnorodność, a ciało nie lubi powtarzać tego samego dzień w dzień.",
+      "durationInFrames": 476,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-4.mp3"
+    },
+    {
+      "type": "stat",
+      "number": "5-6",
+      "label": "treningów w tygodniu — zawodowcy",
+      "context": "Albo nawet dwa razy dziennie przed walką",
+      "chapterLabel": "Zawodowcy",
+      "narration": "A na poziomie zawodowym? Pięć, sześć razy w tygodniu. A przed walką nawet dwa razy dziennie. Tyle że to nie jest dla amatora — to harmonogram pracy, nie hobby.",
+      "durationInFrames": 342,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-5.mp3"
+    },
+    {
+      "type": "visual",
+      "icon": "🛌",
+      "headline": "Regeneracja to też trening",
+      "subtext": "Mięśnie rosną podczas odpoczynku, nie podczas wysiłku",
+      "variant": "dark",
+      "chapterLabel": "Regeneracja",
+      "narration": "I tu jest rzecz, którą większość początkujących ignoruje. Mięśnie nie rosną podczas treningu. Rosną podczas snu i odpoczynku. Bez tego nie ma postępów — jest tylko zmęczenie.",
+      "durationInFrames": 329,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-6.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Sygnały przetrenowania",
+      "bullets": [
+        "Chroniczne zmęczenie nawet po dniu wolnym",
+        "Spadek formy zamiast wzrostu",
+        "Gorszy sen, gorszy nastrój"
+      ],
+      "chapterLabel": "Sygnały ostrzegawcze",
+      "narration": "Jak rozpoznać że przesadzasz? Po pierwsze — budzisz się zmęczony, nawet po dniu wolnym. Po drugie — forma idzie w dół, mimo że trenujesz więcej. Po trzecie — sen pogarsza się, nastrój opada. Jeśli widzisz dwa z trzech, zwolnij na tydzień.",
+      "durationInFrames": 533,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-7.mp3"
+    },
+    {
+      "type": "comparison",
+      "title": "Ilość kontra jakość",
+      "left": {
+        "label": "Za dużo",
+        "value": "Spadek",
+        "note": "Codzienne treningi bez planu = przetrenowanie i kontuzje"
+      },
+      "right": {
+        "label": "W sam raz",
+        "value": "Wzrost",
+        "note": "Regularność + regeneracja = trwałe postępy"
+      },
+      "chapterLabel": "Ilość vs jakość",
+      "narration": "Porównanie jest proste. Codzienny trening bez planu i regeneracji to zjazd w dół — przetrenowanie, kontuzje, frustracja. Regularność z odpoczynkiem to powolny ale ciągły wzrost. Drugie podejście zawsze wygrywa na dłuższą metę.",
+      "durationInFrames": 435,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-8.mp3"
+    },
+    {
+      "type": "products",
+      "headline": "Pierwszy zakup, który ma sens",
+      "products": [
+        {
+          "name": "StormCloud Rękawice bokserskie Boxing Pro Semtex",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/ad17a9618121a98af2ecff9a3e366318/pol_pl_StormCloud-Rekawice-bokserskie-Boxing-Pro-Semtex-57_1.webp"
+        },
+        {
+          "name": "Fairtex Rękawice Bokserskie BGV1 Czarne",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/a63a1a4e0727deb9ff3cafeed09790de/pol_pl_Fairtex-Rekawice-Bokserskie-BGV1-Czarne-913_2.webp"
+        },
+        {
+          "name": "Leone Rękawice bokserskie DNA czarne",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/7142d78f35e76925c57058cb0a7f23ed/pol_pl_Leone-Rekawice-bokserskie-DNA-czarne-245_1.webp"
+        },
+        {
+          "name": "RDX Rękawice bokserskie REX F4 czarno-czerwone",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/0f6b93c3f889d03b8f4a9cac3989e214/pol_pl_RDX-Rekawice-bokserskie-REX-F4-czarno-czerwone-385_1.webp"
+        }
+      ],
+      "chapterLabel": "Sprzęt na start",
+      "narration": "Jeśli właśnie zaczynasz i nie chcesz wypożyczać przepoconych rękawic z klubu — masz cztery sprawdzone modele do wyboru. Od najbardziej podstawowych aż po te profesjonalne.",
+      "durationInFrames": 318,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-9.mp3"
+    },
+    {
+      "type": "outro",
+      "cta": "Sprzęt do treningu w Let's Fight",
+      "headline": "Dobry trening zaczyna się od dobrego sprzętu",
+      "benefits": [
+        "Sprawdzone marki sprzętu do walki",
+        "Szybka wysyłka pod twoje drzwi",
+        "Bezpieczne zwroty do 14 dni"
+      ],
+      "subline": "Wejdź do sklepu →",
+      "url": "sklep.letsfight.pl",
+      "chapterLabel": "Wejdź do sklepu",
+      "narration": "Dobry trening zaczyna się od dobrego sprzętu. Wejdź na sklep kropka letsfight kropka pl, wybierz to co pasuje do twojej dyscypliny — i do zobaczenia na macie.",
+      "durationInFrames": 306,
+      "audioFile": "/audio/jak-czesto-trenowac-kickboxing/scene-10.mp3"
+    }
+  ]
+}

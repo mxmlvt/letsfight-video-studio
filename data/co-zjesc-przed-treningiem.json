@@ -1,0 +1,150 @@
+{
+  "title": "Co zjeść przed treningiem? Praktyczny przewodnik",
+  "slug": "co-zjesc-przed-treningiem",
+  "youtubeDesc": "To co zjesz dwie godziny przed treningiem decyduje o tym, jak będziesz wyglądał na sali. W tym filmie pokazujemy konkretne posiłki — co zjeść rano, co na obiad, a czego unikać.\n\n✅ Węglowodany przed treningiem — paliwo dla mięśni\n✅ Konkretne posiłki: owsianka z bananem, makaron, kurczak\n✅ Nawodnienie — woda kontra izotonik\n✅ Co kompletnie odpuścić: fast food, alkohol, gazowane",
+  "youtubeBullets": [
+    "Posiłek 2-3h przed treningiem dla pełnego efektu",
+    "Bazą są węglowodany — bez nich brak siły na rundach",
+    "Białko wspiera mięśnie, tłuszcze dają długą energię",
+    "Fast food przed treningiem to ciężki żołądek i zgaga"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "question": "Co zjeść przed treningiem, żeby mieć siłę na całą sesję?",
+      "resolution": "To co zjesz dwie godziny wcześniej decyduje o twojej formie na sali.",
+      "badges": [
+        "Dieta",
+        "Energia",
+        "Wydolność"
+      ],
+      "icon": "🍌",
+      "punchFrame": 95,
+      "chapterLabel": "Co zjeść?",
+      "narration": "Co zjeść przed treningiem? To, co znajdzie się na twoim talerzu dwie godziny wcześniej, decyduje o tym, jak będziesz wyglądał na ostatniej rundzie. Konkrety pokażę ci w tym filmie.",
+      "durationInFrames": 290,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-0.mp3"
+    },
+    {
+      "type": "intro",
+      "hook": "Pusty żołądek i pełny żołądek — dwa skrajne sposoby na zepsucie sobie treningu.",
+      "chapterLabel": "Dwa skrajne błędy",
+      "narration": "Pusty żołądek przed treningiem to opadnięcie energii w połowie. Pełny — to zgaga i ciężar w brzuchu. Oba podejścia psują ci godzinę pracy na sali. Pokażę ci jak trafić w sam środek.",
+      "durationInFrames": 365,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-1.mp3"
+    },
+    {
+      "type": "title",
+      "text": "Co zjeść",
+      "subtext": "Konkretne posiłki, konkretne godziny",
+      "chapterLabel": "Temat odcinka",
+      "narration": "Mamy trzy makroskładniki, dwie pory dnia i jeden cel — być w formie, kiedy stajesz na sali.",
+      "durationInFrames": 203,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-2.mp3"
+    },
+    {
+      "type": "iconlist",
+      "headline": "Trzy makroskładniki",
+      "items": [
+        {
+          "icon": "🍞",
+          "text": "Węglowodany — paliwo na rundy"
+        },
+        {
+          "icon": "🍗",
+          "text": "Białko — budulec mięśni"
+        },
+        {
+          "icon": "🥑",
+          "text": "Tłuszcze — długa, stabilna energia"
+        }
+      ],
+      "variant": "light",
+      "chapterLabel": "Makroskładniki",
+      "narration": "Twój posiłek przedtreningowy ma trzy filary. Węglowodany to paliwo, które zużywasz w czasie wysiłku. Białko to budulec, który naprawia mięśnie po treningu. Tłuszcze to długa, stabilna energia. Wszystkie trzy są potrzebne.",
+      "durationInFrames": 412,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-3.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Rano — owsianka z bananem",
+      "bullets": [
+        "Owsianka — błonnik i wolne węglowodany",
+        "Banan — potas dla pracujących mięśni",
+        "Zjedz 2-3 godziny przed treningiem"
+      ],
+      "chapterLabel": "Śniadanie",
+      "narration": "Konkretny przykład na rano to owsianka z bananem. To klasyk i nie bez powodu. Owsianka daje wolne węglowodany, które uwalniają energię stopniowo. Banan dorzuca potas, który pracujące mięśnie kochają. Zjedz dwie, trzy godziny przed treningiem.",
+      "durationInFrames": 487,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-4.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Obiad — makaron ze szpinakiem",
+      "bullets": [
+        "Makaron — długie zasoby energii",
+        "Szpinak — żelazo i witaminy",
+        "Lekki, ale syty"
+      ],
+      "chapterLabel": "Obiad",
+      "narration": "Trenujesz po pracy? Idealny obiad to makaron ze szpinakiem. Węglowodany w makaronie utrzymają cię na rundach przez całą sesję. Szpinak dorzuca żelazo i witaminy. Co ważne — to lekkie danie, więc nie zalega ci w żołądku.",
+      "durationInFrames": 430,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-5.mp3"
+    },
+    {
+      "type": "stat",
+      "number": "2-3",
+      "label": "godziny przed treningiem",
+      "context": "Albo lekki posiłek 1 godzinę wcześniej",
+      "chapterLabel": "Timing",
+      "narration": "Kiedy zjeść? Najlepiej dwie do trzech godzin przed treningiem. Jeśli nie zdążysz, zjedz coś lekkiego godzinę wcześniej — banan, jogurt, garść migdałów. Trening na pusty żołądek po pracy to przepis na opadnięcie energii w piętnastej minucie.",
+      "durationInFrames": 470,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-6.mp3"
+    },
+    {
+      "type": "visual",
+      "icon": "💧",
+      "headline": "Nawodnienie",
+      "subtext": "Woda mineralna w spokoju, izotonik przy intensywności",
+      "variant": "dark",
+      "chapterLabel": "Nawodnienie",
+      "narration": "I nawodnienie — często niedoceniany element. Przed lekkim treningiem wystarczy woda mineralna. Przy intensywnym, długim treningu sięgnij po izotonik. Dorzuca elektrolity, które tracisz z potem.",
+      "durationInFrames": 395,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-7.mp3"
+    },
+    {
+      "type": "comparison",
+      "title": "Co jeść kontra czego unikać",
+      "left": {
+        "label": "Unikaj",
+        "value": "Stop",
+        "note": "Fast food, gazowane, alkohol, smażone na tłuszczu"
+      },
+      "right": {
+        "label": "Wybieraj",
+        "value": "Tak",
+        "note": "Owsianka, makaron, kurczak, ryż, owoce, orzechy"
+      },
+      "chapterLabel": "Co jeść",
+      "narration": "Porównajmy to wprost. Czego unikasz przed treningiem? Fast food, smażone na głębokim tłuszczu, napoje gazowane, alkohol. Wszystko to leży w żołądku i kradnie ci energię. A co wybierasz? Owsianka, makaron, kurczak, ryż, owoce, orzechy. Są lekkie i syte jednocześnie.",
+      "durationInFrames": 760,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-8.mp3"
+    },
+    {
+      "type": "outro",
+      "cta": "Sprzęt do treningu znajdziesz w Let's Fight",
+      "headline": "Dobre jedzenie to połowa pracy. Druga to sprzęt.",
+      "benefits": [
+        "Sprawdzone marki sprzętu do walki",
+        "Szybka wysyłka pod twoje drzwi",
+        "Bezpieczne zwroty do 14 dni"
+      ],
+      "subline": "Wejdź do sklepu →",
+      "url": "sklep.letsfight.pl",
+      "chapterLabel": "Wejdź do sklepu",
+      "narration": "Dobre jedzenie załatwia połowę sprawy. Drugą połowę robi sprzęt. Wszystko czego potrzebujesz znajdziesz na sklep kropka letsfight kropka pl. Do zobaczenia na macie.",
+      "durationInFrames": 307,
+      "audioFile": "/audio/co-zjesc-przed-treningiem/scene-9.mp3"
+    }
+  ]
+}

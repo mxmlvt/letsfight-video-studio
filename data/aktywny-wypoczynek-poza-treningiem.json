@@ -1,0 +1,177 @@
+{
+  "title": "Aktywny wypoczynek — co robić w dni wolne od treningu",
+  "slug": "aktywny-wypoczynek-poza-treningiem",
+  "youtubeDesc": "Dzień wolny od treningu nie musi oznaczać kanapy. W tym filmie pokazujemy formy aktywnego odpoczynku, które przyspieszają regenerację zamiast ją hamować.\n\n✅ Rozciąganie i mobility — niedoceniany superpower\n✅ Spacer, nordic walking, lekki rower\n✅ Sporty wodne i pływanie — regeneracja bez obciążenia stawów\n✅ Trekking i wspinaczka — aktywny urlop dla zawodników",
+  "youtubeBullets": [
+    "Aktywny odpoczynek przyspiesza regenerację bardziej niż leżenie",
+    "Rozciąganie poprawia zakres ruchu i redukuje stres",
+    "Pływanie regeneruje mięśnie bez obciążania stawów",
+    "Nawet 30 min spaceru ma realny wpływ na formę"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "question": "Dzień wolny od treningu — kanapa czy ruch?",
+      "resolution": "Ruch wygrywa. Pokażę ci dlaczego.",
+      "badges": [
+        "Regeneracja",
+        "Mobility",
+        "Wypoczynek"
+      ],
+      "icon": "🌿",
+      "punchFrame": 95,
+      "chapterLabel": "Dzień wolny",
+      "narration": "Masz dzień wolny od treningu — i co dalej? Leżeć na kanapie czy się ruszać? Pokażę ci dlaczego aktywny odpoczynek robi więcej dla twojej formy niż całkowita pauza.",
+      "durationInFrames": 335,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-0.mp3"
+    },
+    {
+      "type": "intro",
+      "hook": "Większość ludzi myśli że regeneracja to leżenie. Lekki ruch robi dla ciebie więcej.",
+      "chapterLabel": "Mit całkowitego odpoczynku",
+      "narration": "Większość ludzi myśli że regeneracja to bezruch. Fizjologia twierdzi inaczej. Lekka aktywność w dzień wolny zwiększa krążenie, dotlenia mięśnie i przyspiesza naprawę tkanek. Bezruch — robi dokładnie odwrotnie.",
+      "durationInFrames": 396,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-1.mp3"
+    },
+    {
+      "type": "title",
+      "text": "Aktywny wypoczynek",
+      "subtext": "Co robić w dni między treningami",
+      "chapterLabel": "Temat odcinka",
+      "narration": "Pięć form aktywnego odpoczynku — od rozciągania na podłodze po wyjazd w Tatry.",
+      "durationInFrames": 175,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-2.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Rozciąganie i mobility",
+      "bullets": [
+        "Większy zakres ruchu w stawach",
+        "Lepszy przepływ krwi w mięśniach",
+        "Mniej stresu, lepszy sen"
+      ],
+      "chapterLabel": "Rozciąganie",
+      "narration": "Pierwsza i najprostsza forma — rozciąganie. Dwadzieścia minut na podłodze w salonie, mata, telefon na bok. Stawy zyskują zakres ruchu, krew płynie szybciej do mięśni, a głowa się wycisza. Dla zawodnika to nie luksus, to konieczność.",
+      "durationInFrames": 505,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-3.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Spacer i nordic walking",
+      "bullets": [
+        "Aktywuje dolne partie mięśni bez obciążenia stawów",
+        "Dotlenia organizm i głowę",
+        "Działa relaksująco — redukuje stres"
+      ],
+      "chapterLabel": "Spacer",
+      "narration": "Druga forma — niedoceniana. Spacer. Wiem jak to brzmi dla osoby która trenuje sztuki walki. Ale godzina marszu po lesie albo nordic walking robi więcej dla regeneracji niż większość ludzi przypuszcza. Mięśnie pracują lekko, stawy odpoczywają, głowa się czyści.",
+      "durationInFrames": 566,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-4.mp3"
+    },
+    {
+      "type": "visual",
+      "icon": "🏊",
+      "headline": "Pływanie — trening bez obciążenia stawów",
+      "subtext": "Idealne między ciężkimi sesjami",
+      "variant": "dark",
+      "chapterLabel": "Pływanie",
+      "narration": "Trzecia opcja, jedna z najlepszych — pływanie. Angażuje całe ciało, ale woda zdejmuje obciążenie ze stawów. Po ciężkim sparingu basen potrafi postawić cię na nogi szybciej niż jakikolwiek masaż.",
+      "durationInFrames": 414,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-5.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Rower — kondycja bez urazów",
+      "bullets": [
+        "Wzmacnia nogi, biodra i pośladki",
+        "Buduje wytrzymałość sercowo-naczyniową",
+        "Mała ilość mikrouszkodzeń = szybka regeneracja"
+      ],
+      "chapterLabel": "Rower",
+      "narration": "Czwarta — rower. W weekend wycieczka rowerowa w góry albo nad jezioro. Nogi pracują lekko, krążenie skacze, kalorie się palą, a żaden trening kontaktowy nie cierpi na tym jutro.",
+      "durationInFrames": 374,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-6.mp3"
+    },
+    {
+      "type": "visual",
+      "icon": "⛰️",
+      "headline": "Aktywny urlop — góry i woda",
+      "subtext": "Tatry, Bieszczady, Mazury, Bałtyk",
+      "variant": "light",
+      "chapterLabel": "Aktywny urlop",
+      "narration": "I piąta forma — większy kaliber. Trekking w Tatrach, kajaki na Mazurach, kitesurfing nad Bałtykiem. Tydzień takiego urlopu i wracasz mocniejszy niż wyjeżdżałeś.",
+      "durationInFrames": 344,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-7.mp3"
+    },
+    {
+      "type": "stat",
+      "number": "30",
+      "label": "minut aktywności w dzień wolny",
+      "context": "Tyle wystarczy, żeby przyspieszyć regenerację",
+      "chapterLabel": "Ile czasu",
+      "narration": "Ile czasu na to potrzebujesz? Naprawdę tylko trzydzieści minut. Spacer, rozciąganie, lekki rower — każda forma działa. Nie chodzi o wysiłek, chodzi o ruch.",
+      "durationInFrames": 298,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-8.mp3"
+    },
+    {
+      "type": "comparison",
+      "title": "Kanapa kontra ruch",
+      "left": {
+        "label": "Pełny bezruch",
+        "value": "Wolno",
+        "note": "Mięśnie sztywnieją, krążenie zwalnia"
+      },
+      "right": {
+        "label": "Aktywny odpoczynek",
+        "value": "Szybko",
+        "note": "Krew płynie, tkanki się naprawiają, głowa odpoczywa"
+      },
+      "chapterLabel": "Porównanie",
+      "narration": "Porównanie jest proste. Pełny dzień na kanapie — mięśnie sztywnieją, krążenie zwalnia, regeneracja idzie ślimaczo. Aktywny odpoczynek — krew płynie szybciej, tkanki się naprawiają, głowa odpoczywa. Drugie podejście wygrywa za każdym razem.",
+      "durationInFrames": 494,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-9.mp3"
+    },
+    {
+      "type": "products",
+      "headline": "Akcesoria, które pomagają się regenerować",
+      "products": [
+        {
+          "name": "4FIZJO Roller do masażu EPP 33 cm niebieski",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/343fb2a0c0b04a6e7a7084e160b03bf3/pol_pl_4FIZJO-Roller-do-masazu-EPP-33-cm-niebieski-155_1.webp"
+        },
+        {
+          "name": "4FIZJO Roller z wypustkami CROSSFIT EVA 33 cm czarny",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/f849a3c056eddc755e0b62fef0f52387/pol_pl_4FIZJO-Roller-z-wypustkami-CROSSFIT-EVA-33-cm-czarny-158_1.webp"
+        },
+        {
+          "name": "4FIZJO Piłeczka do masażu Lacrosse czarna",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/df51b2f3d7d07422be97a81ef263b5ff/pol_pl_4FIZJO-Pileczka-do-masazu-Lacrosse-czarna-143_1.webp"
+        },
+        {
+          "name": "4FIZJO Podwójna piłeczka do masażu Lacrosse czarna",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/e7b7127e1afa7eb227d2035f808018ac/pol_pl_4FIZJO-Podwojna-pileczka-do-masazu-Lacrosse-czarna-149_1.webp"
+        }
+      ],
+      "chapterLabel": "Regeneracja",
+      "narration": "Jeśli chcesz wycisnąć więcej z dni wolnych, przydają się proste akcesoria do automasażu. Roller, piłeczka albo podwójna piłka pomagają rozluźnić spięte miejsca po sparingach, pracy na worku i treningu siłowym.",
+      "durationInFrames": 429,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-10.mp3"
+    },
+    {
+      "type": "outro",
+      "cta": "Sprzęt do aktywnego trybu życia w Let's Fight",
+      "headline": "Aktywność to inwestycja w twoje treningi",
+      "benefits": [
+        "Sprawdzone marki sprzętu sportowego",
+        "Szybka wysyłka pod twoje drzwi",
+        "Bezpieczne zwroty do 14 dni"
+      ],
+      "subline": "Wejdź do sklepu →",
+      "url": "sklep.letsfight.pl",
+      "chapterLabel": "Wejdź do sklepu",
+      "narration": "Twoja forma na przyszłotygodniowym treningu zależy od tego co dzisiaj zrobisz na kanapie. Wszystko czego potrzebujesz znajdziesz na sklep kropka letsfight kropka pl.",
+      "durationInFrames": 289,
+      "audioFile": "/audio/aktywny-wypoczynek-poza-treningiem/scene-11.mp3"
+    }
+  ]
+}

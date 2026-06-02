@@ -1,0 +1,93 @@
+{
+  "__instruction": "TEN PLIK to szablon strukturalny. Nie kopiuj 1:1 sekcji artykułu jako bulletów — to brzmi jak FAQ. Buduj łuk narracyjny: hook → konflikt/problem → demonstracja → konkret → CTA. Każda scena MUSI mieć pole `narration` z gotowym tekstem lektora w naturalnym języku mówionym (nie z dwukropkami i nie z listami z artykułu).",
+
+  "title": "Tytuł odcinka YouTube",
+  "slug": "slug-wpisu",
+
+  "__youtube_meta": "Pola dla generate-descriptions.js:",
+  "youtubeDesc": "2-3 zdania intro do filmu na YouTube (nie kopia narracji ani artykułu).",
+  "youtubeBullets": [
+    "Konkretne, weryfikowalne stwierdzenia — nie marketingowy bełkot",
+    "Liczba/fakt zamiast superlatywu"
+  ],
+
+  "__narration_rules": [
+    "Pisz tak jak się mówi, nie jak się czyta artykuł. Krótkie zdania.",
+    "Nigdy nie sklejaj nagłówka i podtytułu z tej samej sceny w jedno zdanie czytane przez lektora — zostaje sztuczna pauza.",
+    "Łącz sceny mostkami narracyjnymi ('OK, ale jak to wygląda w praktyce?'), nie skacz między listami.",
+    "Skróty (MMA, BJJ, KSW, UFC, RDX) pisz w narracji wielkimi literami — generator zamieni je na polską wymowę liter."
+  ],
+
+  "scenes": [
+    {
+      "__purpose": "HOOK — pierwsze 5 sekund. Pytanie/scena/postać, nie tytuł artykułu.",
+      "type": "hook",
+      "question": "Pytanie wciągające widza w temat",
+      "resolution": "Krótka, mocna odpowiedź — obietnica filmu",
+      "badges": ["3-4 słowa kluczowe — opcjonalne"],
+      "icon": "🥊",
+      "narration": "Pełny tekst lektora dla hooka — naturalny, mówiony.",
+      "chapterLabel": "Hook"
+    },
+    {
+      "__purpose": "INTRO / kontekst — kto to mówi, czemu warto słuchać. Jedno-dwa zdania.",
+      "type": "intro",
+      "hook": "Krótkie zdanie kontekstowe",
+      "narration": "Tekst lektora.",
+      "chapterLabel": "Wprowadzenie"
+    },
+    {
+      "__purpose": "TITLE — tytuł odcinka NA EKRANIE. UWAGA: narration nie powinna być sklejką text+subtext. Napisz osobne, naturalne zdanie wprowadzające do tematu.",
+      "type": "title",
+      "text": "TYTUŁ NA EKRANIE",
+      "subtext": "Podtytuł NA EKRANIE",
+      "narration": "Naturalne zdanie wprowadzające — nie czytaj nagłówka i podtytułu po kolei z pauzą.",
+      "chapterLabel": "Tytuł"
+    },
+    {
+      "__purpose": "CONTENT — konkret. 3 bullety NA EKRANIE, ale narracja je opowiada zdaniami złożonymi, nie wylicza.",
+      "type": "content",
+      "headline": "Nagłówek sekcji",
+      "bullets": [
+        "Krótki bullet 1 (do 60 znaków, na ekranie)",
+        "Krótki bullet 2",
+        "Krótki bullet 3"
+      ],
+      "narration": "Tu opowiadasz te trzy rzeczy jako spójną myśl, łącząc je przykładami. Nie jako listę.",
+      "chapterLabel": "Nazwa rozdziału"
+    },
+    {
+      "__purpose": "STAT — jedna mocna liczba + kontekst. Najlepiej działa po scenie problemu.",
+      "type": "stat",
+      "number": "600",
+      "label": "Krótki opis liczby",
+      "context": "Co ta liczba znaczy dla widza",
+      "narration": "Opowiedz liczbę z kontekstem porównawczym.",
+      "chapterLabel": "Statystyka"
+    },
+    {
+      "__purpose": "COMPARISON — A vs B. UWAGA: wartości w 'value' powinny być rzeczownikami które mają sens jako etykieta na karcie. NIE używaj 'Kompleks' (brzmi jak psychika). Lepiej: 'Pełny', 'Wszechstronny', 'Całościowy'.",
+      "type": "comparison",
+      "title": "A vs B",
+      "left": { "label": "Opcja A", "value": "Etykieta", "note": "Krótka uwaga" },
+      "right": { "label": "Opcja B", "value": "Etykieta", "note": "Krótka uwaga" },
+      "narration": "Opowiedz porównanie zdaniami, nie etykietami z kart.",
+      "chapterLabel": "Porównanie"
+    },
+    {
+      "__purpose": "OUTRO — CTA. WSZYSTKIE claims muszą być prawdziwe. Klient się burzy o wymyślone liczby (np. 'ponad 30 marek' gdy faktycznie jest 14). Pisz uczciwie albo używaj zwrotów bez liczb ('sprawdzone marki', 'szybka wysyłka').",
+      "type": "outro",
+      "cta": "Główne wezwanie do działania",
+      "headline": "Tekst dużą czcionką na ekranie (jeśli inny niż cta)",
+      "benefits": [
+        "Prawdziwy benefit 1",
+        "Prawdziwy benefit 2",
+        "Prawdziwy benefit 3"
+      ],
+      "subline": "Zamów teraz →",
+      "url": "sklep.letsfight.pl",
+      "narration": "Tekst lektora — może nawiązać do treści filmu, nie tylko reklamować sklep.",
+      "chapterLabel": "CTA"
+    }
+  ]
+}

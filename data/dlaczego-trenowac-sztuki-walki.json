@@ -1,0 +1,194 @@
+{
+  "title": "Dlaczego trenować sztuki walki? Korzyści dla zdrowia",
+  "slug": "dlaczego-trenowac-sztuki-walki",
+  "youtubeDesc": "Sztuki walki to jeden z niewielu sportów, który rozwija ciało i głowę w tym samym tempie. W tym filmie pokazujemy konkretnie — co zyskujesz, jak to wygląda w praktyce i od czego zacząć.\n\n✅ Co realnie daje godzina treningu — kondycja, siła, koordynacja\n✅ Dlaczego trening walki działa też na głowę: mniej stresu, więcej pewności\n✅ Siłownia vs sztuki walki — co dostajesz w pakiecie\n✅ Dla kogo: dzieci, dorośli, seniorzy — i czemu wiek nie jest barierą",
+  "youtubeBullets": [
+    "Godzina treningu MMA spala ok. 600 kcal — więcej niż większość kardio",
+    "Trening angażuje całe ciało jednocześnie — góra i dół, nie tylko jedna partia",
+    "Regularne ćwiczenia walki wyraźnie redukują stres i poprawiają sen",
+    "Sztuki walki uczą samodyscypliny przekładającej się na pracę i naukę"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "question": "Szukasz treningu, który zmienia ciało i głowę jednocześnie?",
+      "resolution": "Sztuki walki dają ci to, czego nie da żaden inny sport.",
+      "badges": [
+        "MMA",
+        "Boks",
+        "BJJ",
+        "Muay Thai"
+      ],
+      "icon": "🥊",
+      "punchFrame": 95,
+      "chapterLabel": "Intro — dlaczego warto?",
+      "narration": "Szukasz treningu, który zmienia ciało i głowę jednocześnie? Sztuki walki mogą dać Ci coś, czego nie znajdziesz na siłowni. Wyjaśnię Ci dlaczego.",
+      "durationInFrames": 305,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-0.mp3"
+    },
+    {
+      "type": "intro",
+      "hook": "Miliony ludzi na świecie trenują sztuki walki — i robią to z bardzo konkretnego powodu.",
+      "chapterLabel": "Dlaczego ludzie zaczynają trenować?",
+      "narration": "Miliony ludzi na całym świecie trenują sztuki walki. I nie chodzi tu o walkę w klatce. Chodzi o to, że godzina takiego treningu daje ci więcej niż trzy godziny standardowego kardio.",
+      "durationInFrames": 314,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-1.mp3"
+    },
+    {
+      "type": "title",
+      "text": "Co realnie dostajesz?",
+      "subtext": "Korzyści dla zdrowia fizycznego i psychicznego",
+      "chapterLabel": "Temat odcinka",
+      "narration": "Rozłóżmy to na konkrety — co dokładnie zmienia się w twoim ciele i głowie, kiedy zaczynasz trenować.",
+      "durationInFrames": 203,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-2.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Zacznijmy od ciała",
+      "bullets": [
+        "Kondycja sercowo-naczyniowa idzie ostro w górę",
+        "Pracuje cały tułów, nogi i ręce — jednocześnie",
+        "Tłuszcz schodzi szybciej niż na rowerku"
+      ],
+      "chapterLabel": "Co zmienia się w ciele",
+      "narration": "Zacznijmy od ciała. Już po kilku tygodniach widać różnicę w kondycji — bo trening walki to interwały, twoje serce uczy się pracować pod obciążeniem. Drugi element: pracuje wszystko naraz. Nogi, biodra, tułów, ramiona — żaden inny sport nie angażuje tylu mięśni w jednej rundzie. I jeszcze trzeci, dla wielu najważniejszy: tłuszcz schodzi szybciej niż na klasycznym kardio.",
+      "durationInFrames": 696,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-3.mp3"
+    },
+    {
+      "type": "stat",
+      "number": "600",
+      "label": "kalorii w godzinie treningu MMA",
+      "context": "Tyle, co bieg po górach. Tyle, ile nie spalisz na rowerze.",
+      "chapterLabel": "600 kalorii",
+      "narration": "Konkretna liczba: sześćset kalorii w godzinie. Tyle spalisz na zwykłym treningu MMA. To więcej niż jogging, więcej niż rower, więcej niż basen. I to bez nudzenia się na bieżni.",
+      "durationInFrames": 409,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-4.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Gibkość i koordynacja",
+      "bullets": [
+        "Większy zakres ruchu w stawach",
+        "Lepsza koordynacja — całe ciało gra razem",
+        "Mocniejsze mięśnie stabilizujące — mniej kontuzji"
+      ],
+      "chapterLabel": "Gibkość i koordynacja",
+      "narration": "Ale kondycja to dopiero pierwsza zaleta. Bo sztuki walki uczą twoje ciało koordynacji, której większość ludzi nigdy nie zbuduje na siłowni. Stawy mają większy zakres ruchu. Mózg uczy się synchronizować górę z dołem. A mięśnie stabilizujące — te które chronią cię przed kontuzją w codziennym życiu — pracują na każdym treningu.",
+      "durationInFrames": 576,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-5.mp3"
+    },
+    {
+      "type": "visual",
+      "icon": "🧠",
+      "headline": "Ale to nie tylko ciało",
+      "subtext": "Najciekawsze rzeczy dzieją się w głowie",
+      "variant": "dark",
+      "chapterLabel": "Przełącz się — głowa",
+      "narration": "I tu zaczyna się ta część, której większość ludzi nie spodziewa się przed pierwszym treningiem. Bo najciekawsze rzeczy dzieją się w głowie.",
+      "durationInFrames": 223,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-6.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Co zmienia się w głowie",
+      "bullets": [
+        "Stres spada — endorfiny i lepszy sen",
+        "Pewność siebie rośnie, ale bez zadęcia",
+        "Łatwiej się skupić w pracy i w nauce"
+      ],
+      "chapterLabel": "Co zmienia się w głowie",
+      "narration": "Trzy rzeczy zauważysz najszybciej. Stres po prostu zniknie z Twoich barków — po godzinie sparingu trudno pamiętać, czym się rano denerwowałeś. Urośnie Twoja pewność siebie. I łatwiej będzie ci się skupić — bo w treningu walki nie da się myśleć o niczym innym.",
+      "durationInFrames": 450,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-7.mp3"
+    },
+    {
+      "type": "comparison",
+      "title": "Siłownia kontra sztuki walki",
+      "left": {
+        "label": "Siłownia",
+        "value": "Częściowy",
+        "note": "Siła i masa. Reszta zostaje w tyle."
+      },
+      "right": {
+        "label": "Sztuki walki",
+        "value": "Pełny",
+        "note": "Siła, kondycja, koordynacja, głowa, samoobrona."
+      },
+      "chapterLabel": "Siłownia vs sztuki walki",
+      "narration": "Porównajmy to wprost. Siłownia daje ci siłę i masę — bardzo dobrze, tylko że tu się kończy. Sztuki walki dają ci to samo plus kondycję, plus koordynację, plus odporność psychiczną, plus realną umiejętność obronienia siebie i Twojej rodziny. Pełny pakiet w jednej godzinie tygodnia.",
+      "durationInFrames": 515,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-8.mp3"
+    },
+    {
+      "type": "iconlist",
+      "headline": "Dla kogo to jest?",
+      "items": [
+        {
+          "icon": "👶",
+          "text": "Dla dzieci — dyscyplina i pewność siebie"
+        },
+        {
+          "icon": "💪",
+          "text": "Dla dorosłych — kondycja i mniej stresu"
+        },
+        {
+          "icon": "🧓",
+          "text": "Dla seniorów — równowaga i mobilność"
+        }
+      ],
+      "variant": "light",
+      "chapterLabel": "Dla kogo",
+      "narration": "I teraz najczęstsze pytanie: czy to jest dla mnie? Krótka odpowiedź: tak. Dzieci wynoszą z treningu dyscyplinę i pewność siebie. Dorośli — kondycję i ucieczkę od stresu. Seniorzy — równowagę i zakres ruchu, którego nie da im żadna gimnastyka. Wiek nie jest barierą, a dobry trener dostosuje intensywność i poziom trudności dla swoich podopiecznych.",
+      "durationInFrames": 750,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-9.mp3"
+    },
+    {
+      "type": "products",
+      "headline": "Jeśli chcesz zacząć — od czego?",
+      "products": [
+        {
+          "name": "Leone rękawice bokserskie THUNDER",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/e22fee43086f981a0c07a223bb40c26f/pol_pl_Leone-rekawice-bokserskie-THUNDER-248_1.webp",
+          "price": ""
+        },
+        {
+          "name": "StormCloud Rękawice bokserskie Boxing Pro czarne",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/2bc923114e1efa69ba699dc33d63ff08/pol_pl_StormCloud-Rekawice-bokserskie-Boxing-Pro-czarne-56_1.webp",
+          "price": ""
+        },
+        {
+          "name": "RDX Rękawice bokserskie REX F4 czarno-niebieskie",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/47ed3b3a8e101f69ce2d3030f33fa95b/pol_pl_RDX-Rekawice-bokserskie-REX-F4-czarno-niebieskie-386_1.webp",
+          "price": ""
+        },
+        {
+          "name": "Everlast Rękawice bokserskie Powerlock 2 Black",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/70153cd0a7ff6e7def9ca8bfb31a419f/pol_pl_Everlast-Rekawice-bokserskie-Powerlock-2-Black-900_1.webp",
+          "price": ""
+        }
+      ],
+      "chapterLabel": "Sprzęt — od czego zacząć",
+      "narration": "Jeśli to cię przekonało i chcesz spróbować — zacznij od jednego: od dobrych rękawic. To pierwszy zakup, który robi różnicę. Tu masz cztery sprawdzone modele, od podstawowych po profesjonalne.",
+      "durationInFrames": 442,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-10.mp3"
+    },
+    {
+      "type": "outro",
+      "cta": "Sprzęt do treningu znajdziesz w Let's Fight",
+      "headline": "Twój pierwszy trening zaczyna się od dobrego sprzętu",
+      "benefits": [
+        "Sprawdzone marki sprzętu do walki",
+        "Szybka wysyłka pod twoje drzwi",
+        "Bezpieczne zwroty do 14 dni"
+      ],
+      "subline": "Wejdź do sklepu →",
+      "url": "sklep.letsfight.pl",
+      "chapterLabel": "Wejdź do sklepu",
+      "narration": "Twój pierwszy trening zaczyna się od dobrego sprzętu. Wejdź na sklep kropka letsfight kropka pl, zobacz co pasuje do twojej dyscypliny — i do zobaczenia na macie.",
+      "durationInFrames": 299,
+      "audioFile": "/audio/dlaczego-trenowac-sztuki-walki/scene-11.mp3"
+    }
+  ]
+}

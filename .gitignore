@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+output/
+public/audio/
+data/*.raw.txt
+dist/
+.DS_Store
+Thumbs.db

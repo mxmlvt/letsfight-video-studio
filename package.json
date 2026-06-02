@@ -1,0 +1,39 @@
+{
+  "name": "letsfight-video-studio",
+  "version": "1.0.0",
+  "description": "YouTube video generator for sklep.letsfight.pl",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "tsx scripts/render-video.ts",
+    "voice": "tsx scripts/generate-voice.ts",
+    "pipeline": "tsx scripts/pipeline.ts",
+    "fetch": "tsx scripts/fetch-post.ts",
+    "descriptions": "node scripts/generate-descriptions.js"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "@remotion/google-fonts": "^4.0.438",
+    "@remotion/layout-utils": "^4.0.438",
+    "@remotion/motion-blur": "^4.0.438",
+    "@remotion/noise": "^4.0.438",
+    "@remotion/paths": "^4.0.438",
+    "@remotion/renderer": "4.0.290",
+    "@remotion/shapes": "^4.0.438",
+    "@remotion/transitions": "^4.0.438",
+    "dotenv": "^16.5.0",
+    "graphql": "^16.10.0",
+    "graphql-request": "^7.1.2",
+    "node-fetch": "^3.3.2",
+    "remotion": "4.0.290"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "title": "Jak przygotować się na pierwszy trening boksu?",
+  "slug": "jak-przygotowac-sie-na-trening-boksu",
+  "youtubeDesc": "Pierwszy trening boksu to nie jest test — to nauka. W tym filmie pokazujemy konkretnie, co spakować, co umieć i czego nie kupować przed pierwszym razem na sali.\n\n✅ Lista rzeczy na pierwsze zajęcia (krótsza niż myślisz)\n✅ Rozgrzewka — czemu od niej zależy całe twoje bezpieczeństwo\n✅ Klub czy trening w domu — co realnie wybrać\n✅ 2-3 treningi w tygodniu — czemu nie więcej na start",
+  "youtubeBullets": [
+    "Na pierwszy trening NIE kupujesz rękawic — klub wypożyczy",
+    "Strój sportowy, butelka wody, ręcznik — tyle wystarczy",
+    "Bez rozgrzewki nie ma boksu — kontuzja jest pewna",
+    "Zacznij od 2-3 treningów tygodniowo, nie codziennie"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "question": "Idziesz na pierwszy trening boksu i nie wiesz czego się spodziewać?",
+      "resolution": "Trener wie. Ty masz tylko zrobić trzy rzeczy dobrze.",
+      "badges": [
+        "Boks",
+        "Pierwszy trening",
+        "Start"
+      ],
+      "icon": "🥊",
+      "punchFrame": 95,
+      "chapterLabel": "Pierwszy trening",
+      "narration": "Idziesz na pierwszy trening boksu i nie do końca wiesz czego się spodziewać? Spokojnie. Trener wie co robić, ty masz tylko zrobić trzy rzeczy dobrze. Zaraz ci je pokażę.",
+      "durationInFrames": 344,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-0.mp3"
+    },
+    {
+      "type": "intro",
+      "hook": "Pierwszy trening boksu to nie test sprawnościowy. To godzina nauki — nikt cię nie sprawdza.",
+      "chapterLabel": "Realność pierwszego treningu",
+      "narration": "Większość ludzi się stresuje, że na pierwszym treningu zostaną wystawieni do sparingu. Nie. Pierwszy trening boksu to godzina nauki postawy i podstawowych ciosów. Trener wie że jesteś początkujący i nie wpuszcza cię od razu w ogień.",
+      "durationInFrames": 414,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-1.mp3"
+    },
+    {
+      "type": "title",
+      "text": "Jak się przygotować?",
+      "subtext": "Co spakować, co umieć, co odpuścić",
+      "chapterLabel": "Temat odcinka",
+      "narration": "Mamy trzy bloki przygotowania — co zabrać, na co zwrócić uwagę i czego nie kupować.",
+      "durationInFrames": 180,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-2.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Co spakować",
+      "bullets": [
+        "Wygodny strój sportowy",
+        "Butelka wody albo izotonik",
+        "Ręcznik i buty na zmianę"
+      ],
+      "chapterLabel": "Co spakować",
+      "narration": "Lista rzeczy do plecaka jest krótsza niż się spodziewasz. Wygodny strój — najlepiej nic obcisłego ani luźnego. Butelka wody albo izotonik, jeśli trenujesz wieczorem. Ręcznik na pot. Buty na zmianę dla higieny — bo na podłodze sali jeszcze przed chwilą były czyjeś trampki z błotem. I to wszystko, co musisz zabrać.",
+      "durationInFrames": 570,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-3.mp3"
+    },
+    {
+      "type": "visual",
+      "icon": "🤝",
+      "headline": "Czego NIE kupujesz na pierwszy raz",
+      "subtext": "Rękawice klub wypożyczy — sprawdź zanim wydasz",
+      "variant": "dark",
+      "chapterLabel": "Co odpuścić",
+      "narration": "I rzecz najważniejsza — czego nie kupujesz na pierwszy raz. Rękawic. Większość klubów ma własny zestaw dla początkujących. Idź potrenuj, zobacz czy ci się podoba, dowiedz się od trenera jaki rozmiar ci pasuje — a potem kupisz świadomie.",
+      "durationInFrames": 497,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-4.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Rozgrzewka to nie opcja",
+      "bullets": [
+        "Krew szybciej dopływa do mięśni",
+        "Stawy się uruchamiają, ryzyko urazów spada",
+        "Skakanka 5 minut to klasyka boksu"
+      ],
+      "chapterLabel": "Rozgrzewka",
+      "narration": "Drugi punkt to rozgrzewka. Nie pomijaj jej nigdy, nawet kiedy spóźnisz się na trening. Krew dopływa szybciej do mięśni, stawy się uruchamiają, a ryzyko urazów leci w dół. Pięć minut na skakance to klasyka boksu — i nie jest to przypadek.",
+      "durationInFrames": 437,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-5.mp3"
+    },
+    {
+      "type": "comparison",
+      "title": "Klub kontra trening w domu",
+      "left": {
+        "label": "Trening w domu",
+        "value": "Wygoda",
+        "note": "Bez stresu, własna pora, ale brak korekty trenera"
+      },
+      "right": {
+        "label": "Klub bokserski",
+        "value": "Postęp",
+        "note": "Trener, partnerzy, sparing — szybszy realny rozwój"
+      },
+      "chapterLabel": "Klub vs dom",
+      "narration": "Trzeci punkt dotyczy tego, gdzie trenować. Trening w domu z youtube jest wygodny, ale ma jedną wadę — nikt nie poprawi ci złej techniki. A złe nawyki w boksie zostają z tobą na lata. Klub daje trenera, partnerów i sparing — pierwsze pół roku warto spędzić właśnie tam.",
+      "durationInFrames": 504,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-6.mp3"
+    },
+    {
+      "type": "stat",
+      "number": "2-3",
+      "label": "treningi w tygodniu na start",
+      "context": "Po dwóch miesiącach możesz zwiększyć",
+      "chapterLabel": "Ile trenować",
+      "narration": "Została jeszcze częstotliwość. Na start zacznij od dwóch, maksymalnie trzech treningów w tygodniu. Wiem, że chcesz codziennie. Ale ciało potrzebuje czasu, żeby się zaadaptować. Po dwóch miesiącach możesz spokojnie wejść na trzy, cztery sesje.",
+      "durationInFrames": 432,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-7.mp3"
+    },
+    {
+      "type": "products",
+      "headline": "Kiedy już chcesz własne rękawice",
+      "products": [
+        {
+          "name": "Leone rękawice bokserskie THUNDER",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/e22fee43086f981a0c07a223bb40c26f/pol_pl_Leone-rekawice-bokserskie-THUNDER-248_1.webp"
+        },
+        {
+          "name": "StormCloud Rękawice bokserskie Boxing Pro czarne",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/2bc923114e1efa69ba699dc33d63ff08/pol_pl_StormCloud-Rekawice-bokserskie-Boxing-Pro-czarne-56_1.webp"
+        },
+        {
+          "name": "RDX Rękawice bokserskie REX F4 czarno-niebieskie",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/47ed3b3a8e101f69ce2d3030f33fa95b/pol_pl_RDX-Rekawice-bokserskie-REX-F4-czarno-niebieskie-386_1.webp"
+        },
+        {
+          "name": "Everlast Rękawice bokserskie Powerlock 2 Black",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/70153cd0a7ff6e7def9ca8bfb31a419f/pol_pl_Everlast-Rekawice-bokserskie-Powerlock-2-Black-900_1.webp"
+        }
+      ],
+      "chapterLabel": "Sprzęt",
+      "narration": "Kiedy już zdecydujesz, że boks to twoja bajka, przychodzi czas na własne rękawice. Tu masz cztery sprawdzone modele, od dwunastu uncji po szesnaście. Trener doradzi, jaki rozmiar pasuje do twojej wagi.",
+      "durationInFrames": 365,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-8.mp3"
+    },
+    {
+      "type": "outro",
+      "cta": "Sprzęt do boksu w Let's Fight",
+      "headline": "Najpierw sprawdź na sali. Potem kup świadomie.",
+      "benefits": [
+        "Sprawdzone marki sprzętu do walki",
+        "Szybka wysyłka pod twoje drzwi",
+        "Bezpieczne zwroty do 14 dni"
+      ],
+      "subline": "Wejdź do sklepu →",
+      "url": "sklep.letsfight.pl",
+      "chapterLabel": "Wejdź do sklepu",
+      "narration": "Pierwsze tygodnie spędzisz w klubie, z wypożyczonymi rękawicami. Kiedy poczujesz że to twoja bajka — wejdź na sklep kropka letsfight kropka pl i wybierz coś swojego. Do zobaczenia na ringu.",
+      "durationInFrames": 357,
+      "audioFile": "/audio/jak-przygotowac-sie-na-trening-boksu/scene-9.mp3"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "title": "Jak dobrać rękawice bokserskie? Kompletny przewodnik",
+  "slug": "jak-dobrac-rekawice",
+  "youtubeDesc": "Złe rękawice to złamane kciuki, otarcia i kontuzje nadgarstków. W tym filmie pokazujemy jak wybrać rękawice, które naprawdę pasują do ciebie — wagą, rozmiarem i materiałem.\n\n✅ Co to są \"oz\" i jakie pasują do twojej wagi\n✅ Skóra naturalna kontra syntetyczna — kiedy warto dopłacić\n✅ Damskie, męskie, dziecięce — różnice które mają znaczenie\n✅ Rękawice do worka kontra sparingu — różne narzędzia",
+  "youtubeBullets": [
+    "12 oz to najuniwersalniejszy rozmiar dla początkujących",
+    "Sparing: minimum 14 oz, najlepiej 16 oz",
+    "Skóra naturalna trzyma kilka lat, syntetyk rok",
+    "Owijka pod rękawicami to nie opcja — to konieczność"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "question": "Jakie rękawice kupić na start? 12, 14 czy 16 uncji?",
+      "resolution": "Krótka odpowiedź dla większości ludzi: 12 oz. A teraz wytłumaczę dlaczego.",
+      "badges": [
+        "Rękawice",
+        "Boks",
+        "Wybór"
+      ],
+      "icon": "🥊",
+      "punchFrame": 95,
+      "chapterLabel": "Jakie wybrać?",
+      "narration": "Jakie rękawice kupić, kiedy decydujesz się na pierwszą parę? Dwanaście uncji, czternaście, szesnaście? Krótka odpowiedź dla większości ludzi: dwanaście. A teraz wyjaśnię dlaczego i kiedy ta odpowiedź się zmienia.",
+      "durationInFrames": 406,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-0.mp3"
+    },
+    {
+      "type": "intro",
+      "hook": "Źle dobrane rękawice nie są tylko niewygodne — potrafią cię realnie skontuzjować.",
+      "chapterLabel": "Czemu to ważne",
+      "narration": "Źle dobrane rękawice to nie tylko niewygoda. To realne ryzyko — złamany kciuk, skręcony nadgarstek, otarcia. Jeden zakup to inwestycja na lata, więc warto się chwilę zastanowić.",
+      "durationInFrames": 393,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-1.mp3"
+    },
+    {
+      "type": "title",
+      "text": "Jak wybrać rękawice",
+      "subtext": "Waga, rozmiar, materiał — krok po kroku",
+      "chapterLabel": "Temat odcinka",
+      "narration": "Czekają cię trzy decyzje przed kupieniem rękawic — waga, materiał i przeznaczenie.",
+      "durationInFrames": 187,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-2.mp3"
+    },
+    {
+      "type": "stat",
+      "number": "12",
+      "label": "uncji — uniwersalny start dla większości",
+      "context": "Trening na worku, tarczach, lekkie ćwiczenia w parach",
+      "chapterLabel": "12 uncji",
+      "narration": "Zaczynamy od wagi. Dwanaście uncji to standard dla początkujących dorosłych. Pasuje do treningu na worku, tarczach, lekkich ćwiczeń w parach. Większość ludzi w klubie ma właśnie taki rozmiar.",
+      "durationInFrames": 365,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-3.mp3"
+    },
+    {
+      "type": "iconlist",
+      "headline": "Rozmiary na start",
+      "items": [
+        {
+          "icon": "👨",
+          "text": "Mężczyźni: 12 oz na start, 14-16 do sparingu"
+        },
+        {
+          "icon": "👩",
+          "text": "Kobiety: 10 oz na start, 12 do sparingu"
+        },
+        {
+          "icon": "👶",
+          "text": "Dzieci: 4-8 oz w zależności od wieku"
+        }
+      ],
+      "variant": "light",
+      "chapterLabel": "Rozmiary",
+      "narration": "Rozłóżmy to bardziej konkretnie. Mężczyźni zaczynają od dwunastu uncji, do sparingu wchodzą na czternaście albo szesnaście. Kobiety zazwyczaj startują z dziesiątką, na sparing wchodzą na dwanaście. Dzieci to inna bajka — od czterech do ośmiu uncji w zależności od wieku.",
+      "durationInFrames": 484,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-4.mp3"
+    },
+    {
+      "type": "visual",
+      "icon": "🛡️",
+      "headline": "Do sparingu zawsze więcej",
+      "subtext": "Minimum 14 oz — chroni partnera, nie tylko ciebie",
+      "variant": "dark",
+      "chapterLabel": "Sparing",
+      "narration": "Ważna rzecz dotycząca sparingu. Większe rękawice nie są dla twojej wygody — są dla bezpieczeństwa partnera. Im więcej pianki, tym lżejsze uderzenie dla niego. Dlatego sparing to minimum czternaście uncji, a w większości klubów obowiązkowe szesnaście.",
+      "durationInFrames": 455,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-5.mp3"
+    },
+    {
+      "type": "comparison",
+      "title": "Skóra naturalna kontra syntetyczna",
+      "left": {
+        "label": "Syntetyk",
+        "value": "Tanio",
+        "note": "Niska cena, mniej trwałe, dobry start"
+      },
+      "right": {
+        "label": "Skóra naturalna",
+        "value": "Trwale",
+        "note": "Wyższa cena, lata pracy, oddycha lepiej"
+      },
+      "chapterLabel": "Materiał",
+      "narration": "Teraz materiał. Syntetyk to niska cena i wystarczająca jakość na pierwszy rok treningów. Skóra naturalna kosztuje więcej, ale wytrzyma lata, oddycha lepiej i nie odkształca się. Klasyczna decyzja — kupić raz drożej czy dwa razy tanio.",
+      "durationInFrames": 629,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-6.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Rękawice do worka kontra sparingowe",
+      "bullets": [
+        "Worek — cieńsza pianka, większa precyzja uderzenia",
+        "Sparing — gruba pianka, ochrona partnera",
+        "Uniwersalne — kompromis, dobre dla początkujących"
+      ],
+      "chapterLabel": "Przeznaczenie",
+      "narration": "I trzecia decyzja to przeznaczenie. Rękawice do worka mają cieńszą piankę i dają lepszą precyzję uderzenia. Sparingowe są grube i miękkie, bo chronią partnera. Na start kup uniwersalne — to kompromis, ale wystarczający na pierwsze sześć miesięcy.",
+      "durationInFrames": 478,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-7.mp3"
+    },
+    {
+      "type": "content",
+      "headline": "Owijka — bez niej nie zakładaj rękawic",
+      "bullets": [
+        "Chroni nadgarstek przed kontuzją",
+        "Stabilizuje kciuk",
+        "Pochłania pot, przedłuża żywotność rękawic"
+      ],
+      "chapterLabel": "Owijka",
+      "narration": "Jedna rzecz, którą wielu początkujących pomija, to owijka pod rękawicami. To nie luksus, tylko konieczność. Stabilizuje nadgarstek przy uderzeniach, chroni kciuk i pochłania pot, więc rękawice nie śmierdzą po miesiącu. Bez owijki nie wkładaj rękawic.",
+      "durationInFrames": 452,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-8.mp3"
+    },
+    {
+      "type": "products",
+      "headline": "Sprawdzone modele dla każdego",
+      "products": [
+        {
+          "name": "Leone rękawice bokserskie THUNDER",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/e22fee43086f981a0c07a223bb40c26f/pol_pl_Leone-rekawice-bokserskie-THUNDER-248_1.webp"
+        },
+        {
+          "name": "StormCloud Rękawice bokserskie Boxing Pro czarne",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/2bc923114e1efa69ba699dc33d63ff08/pol_pl_StormCloud-Rekawice-bokserskie-Boxing-Pro-czarne-56_1.webp"
+        },
+        {
+          "name": "Everlast Rękawice bokserskie Powerlock 2 Black",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/70153cd0a7ff6e7def9ca8bfb31a419f/pol_pl_Everlast-Rekawice-bokserskie-Powerlock-2-Black-900_1.webp"
+        },
+        {
+          "name": "Fairtex Rękawice Bokserskie BGV1 Czarne",
+          "imageUrl": "https://sklep.letsfight.pl/hpeciai/a63a1a4e0727deb9ff3cafeed09790de/pol_pl_Fairtex-Rekawice-Bokserskie-BGV1-Czarne-913_2.webp"
+        }
+      ],
+      "chapterLabel": "Sprawdzone modele",
+      "narration": "Tu masz cztery sprawdzone modele, pokrywające większość potrzeb — od uniwersalnych do specjalistycznych. Wszystkie są dostępne w różnych rozmiarach i wagach.",
+      "durationInFrames": 285,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-9.mp3"
+    },
+    {
+      "type": "outro",
+      "cta": "Wejdź do sklepu Let's Fight",
+      "headline": "Dobre rękawice trzymają lata, złe — miesiące",
+      "benefits": [
+        "Sprawdzone marki sprzętu do walki",
+        "Szybka wysyłka pod twoje drzwi",
+        "Bezpieczne zwroty do 14 dni"
+      ],
+      "subline": "Wejdź do sklepu →",
+      "url": "sklep.letsfight.pl",
+      "chapterLabel": "Wejdź do sklepu",
+      "narration": "Dobre rękawice trzymają lata, złe — kilka miesięcy. Warto wybrać świadomie. Wszystko znajdziesz na sklep kropka letsfight kropka pl. Do zobaczenia na ringu.",
+      "durationInFrames": 326,
+      "audioFile": "/audio/jak-dobrac-rekawice/scene-10.mp3"
+    }
+  ]
+}
